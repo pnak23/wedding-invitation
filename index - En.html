@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nak & Sonat Wedding Invitation</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="photos/AI-icon1.png" type="image/x-icon" />
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- AOS (Animate on Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- Swiper JS CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <!-- Lightbox2 CSS -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="loading">
+    <!-- ============================================ -->
+    <!--                  PRELOADER                   -->
+    <!-- ============================================ -->
+    <div class="loader-wrapper" id="loader">
+      <div class="loader-split-left"></div>
+      <div class="loader-split-right"></div>
+      <div class="loader-content">
+        <svg class="drawing-heart" viewBox="0 0 100 100">
+          <path d="M50,30 C10,10 10,60 50,90 C90,60 90,10 50,30 Z"></path>
+        </svg>
+        <div class="loader-text">N & N</div>
+      </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!--                  NAVBAR                      -->
+    <!-- ============================================ -->
+    <nav class="navbar navbar-expand-lg mainNav fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          >Nak <span style="color: #b58c2c">&</span> SoNat</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-expanded="false"
+          onclick="toggleHamburger(this)"
+        >
+          <div class="hamburger-animated">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#">Home</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdown"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Wedding
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#story">Our Story</a></li>
+                <li><a class="dropdown-item" href="#location">Venue</a></li>
+                <li><a class="dropdown-item" href="#events">Schedule</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#rsvp">RSVP</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">KH</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ============================================ -->
+    <!--               HERO SECTION                   -->
+    <!-- ============================================ -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+          <div class="hero-body">
+            <!-- <span class="pre-title">We're Getting Married</span> -->
+            <div class="wrap-name">
+              <div class="bg-name text-center justify-content-center">
+                <img
+                  src="icon/wrap-name-2.png"
+                  alt="Our Story"
+                  class="img-fluid"
+                />
+                <h2 class="hero-title">
+                  Nak <span style="color: #b58c2c">&</span> SoNat
+                </h2>
+              </div>
+            </div>
+            <h3>The Honor of Your Presence</h3>
+            <p class="hero-text text-center">
+              We are deeply honored to invite Excellencies, Lok Oknha, Madams,
+              Ladies and Gentlemen, and all our beloved friends and family to
+              join us as distinguished guests at our Wedding Blessing Ceremony.
+              This auspicious celebration will take place on: Saturday, February
+              21st, 2026
+            </p>
+
+            <div class="countdown-container">
+              <div class="countdown-item">
+                <div class="countdown-number" id="days">00</div>
+                <div class="countdown-label">Days</div>
+              </div>
+              <div class="countdown-item">
+                <div class="countdown-number" id="hours">00</div>
+                <div class="countdown-label">Hours</div>
+              </div>
+              <div class="countdown-item">
+                <div class="countdown-number" id="minutes">00</div>
+                <div class="countdown-label">Minutes</div>
+              </div>
+              <div class="countdown-item">
+                <div class="countdown-number" id="seconds">00</div>
+                <div class="countdown-label">Seconds</div>
+              </div>
+            </div>
+
+            <div class="btn-group">
+              <img
+                src="icon/bar_footer.png"
+                alt="Our Story"
+                class="img-fluid footer-style"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mouse-scroll">
+        <div class="mouse">
+          <div class="mouse-wheel"></div>
+        </div>
+        <div class="scroll-text">SCROLL DOWN</div>
+      </div>
+    </section>
+    <!-- ============================================ -->
+    <!--              OUR STORY SECTION               -->
+    <!-- ============================================ -->
+    <section id="story" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6" data-aos="fade-right">
+            <img
+              src="photos/SAI_2161.jpg"
+              alt="Our Story"
+              class="img-fluid story-img"
+            />
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="ps-lg-5 mt-5 mt-lg-0">
+              <h2 class="section-title">Our Story</h2>
+              <p class="section-subtitle">HOW IT ALL BEGAN</p>
+              <p>
+                We were neighbors when we were children. I remember us playing
+                and studying together in primary school until grade 3, when she
+                moved away. After that, I didn’t see her for a very long time
+                about 18 years. I often wondered how she was, but life went on,
+                and we were just distant memories to each other.
+              </p>
+              <p>
+                Then, by chance, I saw her again. I went to buy salad and
+                cucumbers, and she was the one selling them. When I saw her,
+                something in me stirred I couldn’t take my eyes off her smile.
+                It was familiar, yet somehow more beautiful than I remembered.
+              </p>
+              <p>
+                We started chatting on Messenger, and at first, it was just
+                casual talk. But slowly, over the course of a year, our
+                conversations grew deeper. I realized I had missed her presence
+                more than I ever knew. Eventually, we became partners, and now,
+                here we are together, after all those years apart.
+              </p>
+              <p>
+                Sometimes I think about how life works in mysterious ways. That
+                chance meeting, her smile, and the patience of reconnecting it
+                all led to this. And I am grateful every day that our paths
+                crossed again.
+              </p>
+              <!-- <a href="#" class="btn btn-primary mt-3">Read More</a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--            MEET THE COUPLE SECTION           -->
+    <!-- ============================================ -->
+    <section id="couple" class="section-padding bg-light-pink">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">Meet The Couple</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          TWO SOULS, ONE HEART
+        </p>
+        <div class="row justify-content-center">
+          <!-- Groom -->
+          <div
+            class="col-lg-5 mb-5 mb-lg-0"
+            data-aos="fade-right"
+            data-aos-delay="200"
+          >
+            <div class="couple-card text-center">
+              <img src="photos/SAI_2234.jpg" alt="Groom" class="couple-img" />
+              <h3>PHEA NAK</h3>
+              <h4>The Groom</h4>
+              <p>
+                An IT developer by day and a dreamer by night, Nak finds joy in
+                solving problems and creating things that make life easier. He
+                loves discovering new technology, exploring hidden cafés, and
+                looks forward to building a future full of love and laughter
+                with Sonat.
+              </p>
+              <div class="social-icons">
+                <a href="https://www.facebook.com/Preahreamz/" target="_blank"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                <a href="https://www.instagram.com/_pnak___/" target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://t.me/peenakz/" target="_blank"
+                  ><i class="fab fa-telegram"></i
+                ></a>
+                <a href="https://www.tiktok.com/@pnak___/" target="_blank"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <!-- Bride -->
+          <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
+            <div class="couple-card text-center">
+              <img src="photos/SAI_2214.jpg" alt="Bride" class="couple-img" />
+              <h3>THOEURN SONAT</h3>
+              <h4>The Bride</h4>
+              <p>
+                A dedicated banker by day and a warm-hearted soul by nature,
+                Sonat brings care and commitment to everything she does. Living
+                just near Nak’s home, her presence has always felt like home
+                itself. She enjoys meaningful conversations, simple joys, and
+                believes in building a future rooted in love, understanding, and
+                shared laughter.
+              </p>
+              <div class="social-icons">
+                <a href="https://www.facebook.com/xex89648uc/" target="_blank"
+                  ><i class="fa-brands fa-facebook-f"></i
+                ></a>
+                <a href="https://www.instagram.com/sonatnat_/" target="_blank"
+                  ><i class="fab fa-instagram"></i
+                ></a>
+                <a href="https://t.me/thoeurn_sonat/" target="_blank"
+                  ><i class="fab fa-telegram"></i
+                ></a>
+                <a href="https://www.tiktok.com/@nnnnahh4/" target="_blank"
+                  ><i class="fab fa-tiktok"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--            WEDDING PARTY SECTION             -->
+    <!-- ============================================ -->
+    <section id="party" class="section-padding">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">A Love That Bloomed</h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          A friendship nurtured into profound, beautiful, and lasting love.
+        </p>
+
+        <!-- Swiper -->
+        <div
+          class="swiper wedding-party-slider"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="party-member">
+                <img src="icon/2.png" alt="Bridesmaid" />
+                <h4>First Met</h4>
+                <p>13 Apr, 2024</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="party-member">
+                <img src="icon/4.png" alt="Bridesmaid" />
+                <h4>Become Couple</h4>
+                <p>26 Jan 2025</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="party-member">
+                <img src="icon/3.png" alt="Bridesmaid" />
+                <h4>Become Fiancé</h4>
+                <p>27 Sep 2025</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="party-member">
+                <img src="icon/married.png" alt="Bridesmaid" />
+                <h4>Married</h4>
+                <p>21 Feb 2026</p>
+              </div>
+            </div>
+          </div>
+          <!-- Add Pagination -->
+          <div class="swiper-pagination mt-4"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--              EVENTS SECTION                  -->
+    <!-- ============================================ -->
+    <section id="events" class="section-padding bg-light-pink">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title" data-aos="fade-up">The Wedding Events</h2>
+          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            JOIN US TO CELEBRATE
+          </p>
+        </div>
+        <ul class="timeline">
+          <li data-aos="fade-right">
+            <div class="timeline-image">
+              <i class="fa-solid fa-scissors"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>The Hair Cutting Ceremony</h4>
+                <p class="subheading">Friday, Feb 20, 2026 | 1:00 PM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/hair_cut.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      It is a traditional ritual to cleanse the mind and body of
+                      all negativity, symbolizing the start of a new life filled
+                      with happiness and prosperity as a married couple, in
+                      accordance with Khmer tradition.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-inverted" data-aos="fade-left">
+            <div class="timeline-image">
+              <i class="fa-solid fa-hands-praying"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>The Blessing & Prayer Ceremony</h4>
+                <p class="subheading">Friday, Feb 20, 2026 | 3:00 PM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/monk_blessing.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      A sacred ceremony to bestow blessings of peace, strength,
+                      and spiritual harmony upon the newlyweds as they embark on
+                      their journey together.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li data-aos="fade-right">
+            <div class="timeline-image"><i class="fa-solid fa-leaf"></i></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>Kansla Cutting Ceremony</h4>
+                <p class="subheading">Friday, Feb 20, 2026 | 5:00 PM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/kansla_cutting.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      This ceremony is an expression of the couple’s deep
+                      gratitude toward their parents for their tender care and
+                      devotion. It serves as a traditional tribute to honor the
+                      "price of the mother’s milk" and the sacrifices made in
+                      raising them until their wedding day.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-inverted" data-aos="fade-left">
+            <div class="timeline-image">
+              <i class="fa-solid fa-apple-whole"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>Betrothal Parade Ceremony</h4>
+                <p class="subheading">Saturday, Feb 21, 2026 | 8:00 AM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/betrothal_parade.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      A joyful procession to the bride’s home to offer respect
+                      and well-wishes. Traditional offerings, including a
+                      variety of fruits, sweets, and refreshments, are carefully
+                      arranged to symbolize abundance and honor for the
+                      families.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li data-aos="fade-right">
+            <div class="timeline-image"><i class="fa-solid fa-ribbon"></i></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>The Knot-Tying & Flower Blessing</h4>
+                <p class="subheading">Saturday, Feb 21, 2026 | 10:00 AM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/KnotTying.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      A moment to share blessings with relatives, friends, and
+                      distinguished guests. Through the tying of sacred threads
+                      and the chanting of prayers by monks, we seek peace,
+                      prosperity, and success for the couple’s future together.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="timeline-inverted" data-aos="fade-left">
+            <div class="timeline-image"><i class="fa-solid fa-ring"></i></div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>The Exchange of Rings</h4>
+                <p class="subheading">Saturday, Feb 21, 2026 | 11:00 AM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/ring_exchange.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      A symbol of eternal commitment, everlasting love, and
+                      loyalty. The ring represents eternity and is worn on the
+                      left ring finger, following the ancient belief that a vein
+                      runs directly from this finger to the heart.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li data-aos="fade-right">
+            <div class="timeline-image">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>Guest Arrival</h4>
+                <p class="subheading">Saturday, Feb 21, 2026 | 5:00 PM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/Guest_Arrival.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      Time to celebrate! An opportunity to meet relatives and
+                      friends and to express the honor of the couple and both
+                      families.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li data-aos="fade-right">
+            <div class="timeline-image">
+              <i class="fa-solid fa-people-robbery"></i>
+            </div>
+            <div class="timeline-panel">
+              <div class="timeline-heading">
+                <h4>Start Dancing</h4>
+                <p class="subheading">Saturday, Feb 21, 2026 | 8:00 PM</p>
+              </div>
+              <div class="timeline-body">
+                <div class="row">
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <img
+                      src="icon/start_dancing.png"
+                      alt="Groom"
+                      class="events-img"
+                    />
+                  </div>
+                  <div class="col-12 col-md-6 col-lg-6">
+                    <p>
+                      Time to celebrate! Join us for a night of dinner, dancing,
+                      and making memories.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--              GALLERY SECTION                 -->
+    <!-- ============================================ -->
+    <section id="gallery" class="section-padding">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title" data-aos="fade-up">Pre-Wedding Gallery</h2>
+          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            A collection of moments and memories captured before we say 'I do.'.
+          </p>
+        </div>
+        <div class="row">
+          <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in">
+            <a
+              href="photos/SAI_1460.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_1460.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          >
+            <a
+              href="photos/SAI_1648.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_1648.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          >
+            <a
+              href="photos/H_G07599.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/H_G07599.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <a
+              href="photos/H_G07668.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/H_G07668.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            <a
+              href="photos/SAI_2526.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_2526.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="500"
+          >
+            <a
+              href="photos/SAI_2556.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_2556.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="300"
+          >
+            <a
+              href="photos/SAI_1949.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_1949.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="400"
+          >
+            <a
+              href="photos/SAI_2140.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_2140.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+          <div
+            class="col-md-4 col-sm-6 gallery-item"
+            data-aos="zoom-in"
+            data-aos-delay="500"
+          >
+            <a
+              href="photos/SAI_1966.jpg"
+              data-lightbox="gallery"
+              data-title="The Proposal"
+            >
+              <img
+                src="photos/SAI_1966.jpg"
+                class="img-fluid"
+                alt="Gallery Image"
+              />
+              <div class="overlay"><i class="fas fa-search-plus"></i></div>
+            </a>
+          </div>
+        </div>
+        <!-- <div class="text-center mt-4">
+          <a href="#" class="btn btn-primary">View Full Gallery</a>
+        </div> -->
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                 RSVP SECTION                 -->
+    <!-- ============================================ -->
+    <section id="rsvp" class="section-padding rsvp-section">
+      <div class="overlay-bg"></div>
+      <div class="container text-center rsvp-content">
+        <h2 class="section-title" data-aos="fade-up">
+          We kindly request confirmation of your attendance.
+        </h2>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          We would be grateful if you would kindly respond by February 21, 2026.
+        </p>
+        <p class="lead mb-4" data-aos="fade-up" data-aos-delay="200">
+          Your presence at the celebration would be greatly valued. May we
+          please have your response regarding attendance?
+        </p>
+        <button
+          type="button"
+          class="btn btn-primary btn-lg"
+          data-bs-toggle="modal"
+          data-bs-target="#rsvpModal"
+        >
+          RSVP Now
+        </button>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--            LOCATION SECTION             -->
+    <!-- ============================================ -->
+    <section id="location" class="section-padding">
+      <div class="container text-center">
+        <h2 class="section-title" data-aos="fade-up">Event Location</h2>
+        <!-- <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          YOUR PRESENCE IS OUR PRESENT
+        </p> -->
+        <div class="row justify-content-center align-items-center g-4">
+          <div class="col-md-6 col-12" data-aos="fade-up" data-aos-delay="300">
+            <div class="map-section">
+              <p class="map-address">📍 Battambang, Cambodia</p>
+              <div class="map-container">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3888.136486147657!2d103.14693899999999!3d12.963116999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU3JzQ3LjIiTiAxMDPCsDA4JzQ5LjAiRQ!5e0!3m2!1sen!2skh!4v1765957742029!5m2!1sen!2skh"
+                  width="600"
+                  height="450"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+              <div class="direction-btn">
+                <a
+                  href="https://maps.app.goo.gl/uyYU12mMgGUEM36K8"
+                  target="_blank"
+                  class="btn btn-primary btn-lg"
+                >
+                  Get Directions
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="location-info">
+              <div class="info-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <h5>Venue</h5>
+                <p>Home of the Bride #54, St. 154, Anlok Kaong Village</p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-location-dot"></i>
+                <h5>Address</h5>
+                <p>
+                  Anlok Kaong Village, Chheu Teal Commune, Bannan District,
+                  Battambang Province
+                </p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-calendar-alt"></i>
+                <h5>Date</h5>
+                <p>Saturday, 21 February 2026</p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-clock"></i>
+                <h5>Time</h5>
+                <p>Reception: 5:00 PM – 10:00 PM</p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-car"></i>
+                <h5>Parking</h5>
+                <p>Free parking available at venue</p>
+              </div>
+
+              <div class="info-card">
+                <i class="fas fa-phone"></i>
+                <h5>Contact</h5>
+                <p>+855 93 949 149</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                 BLOG QR CODE SECTION                 -->
+    <!-- ============================================ -->
+    <section id="blog" class="section-padding bg-light-pink">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title" data-aos="fade-up">Giftings & Blessings</h2>
+          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+            Followed by the KHQR below
+          </p>
+        </div>
+        <div class="row">
+          <div
+            class="col-lg-6 col-md-6 col-12 mb-4"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div
+              class="card h-100 d-flex justify-content-center align-items-center"
+            >
+              <img
+                src="photos/KHQRS.png"
+                class="card-img-top khqr"
+                alt="Blog Post 1"
+              />
+            </div>
+          </div>
+          <div
+            class="col-lg-6 col-md-6 col-12 mb-4"
+            data-aos="fade-up"
+            data-aos-delay="200"
+          >
+            <div
+              class="card h-100 d-flex justify-content-center align-items-center"
+            >
+              <img
+                src="photos/KHQRR.png"
+                class="card-img-top khqr"
+                alt="Blog Post 1"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                   FOOTER                     -->
+    <!-- ============================================ -->
+    <footer class="footer-main">
+      <div class="container">
+        <div class="row gy-5">
+          <!-- About Section -->
+          <div class="col-lg-4 col-md-12">
+            <a href="#" class="footer-brand">Nak & Sonat</a>
+            <p class="mt-2">
+              Please join us as we embark on our new journey together as husband
+              and wife. We are profoundly grateful for the enduring love and
+              support bestowed upon us by our families and friends. Thank you
+              for being a cherished part of our story and for sharing in this
+              beautiful beginning.
+            </p>
+            <div class="social-icons-footer mt-4">
+              <a href="https://www.facebook.com/Preahreamz/" target="_blank"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="https://www.instagram.com/_pnak___/" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://t.me/peenakz/" target="_blank"
+                ><i class="fab fa-telegram"></i
+              ></a>
+              <a href="https://www.tiktok.com/@pnak___/" target="_blank"
+                ><i class="fab fa-tiktok"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Quick Links Section -->
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#story">Our Story</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#blog">Giftings & Blessings</a></li>
+            </ul>
+          </div>
+
+          <!-- The Wedding Section -->
+          <div class="col-lg-3 col-md-4 col-6">
+            <h5>The Wedding</h5>
+            <ul class="list-unstyled footer-links">
+              <li><a href="#location">Venue</a></li>
+              <li><a href="#events">Schedule</a></li>
+              <li><a href="#gallery">Gallery</a></li>
+              <li><a href="#rsvp">RSVP</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact Info Section -->
+          <div class="col-lg-3 col-md-4">
+            <h5>Contact Us</h5>
+            <ul class="list-unstyled contact-info">
+              <li class="d-flex mb-3">
+                <i class="fas fa-map-marker-alt mt-1"></i>
+                <span
+                  >#54, St. 154, Anlok Kaong Village, Chheu Teal Commune, Bannan
+                  District, Battambang Province</span
+                >
+              </li>
+              <li class="d-flex mb-3">
+                <i class="fas fa-envelope mt-1"></i>
+                <a
+                  href="mailto:hello@jamesandjane.com"
+                  class="text-white text-decoration-none"
+                  >pheanak69@gmail.com</a
+                >
+              </li>
+              <li class="d-flex">
+                <i class="fas fa-phone mt-1"></i>
+                <a
+                  href="tel:+1234567890"
+                  class="text-white text-decoration-none"
+                  >+855 93 949 149</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <div class="container text-center">
+          <p class="mb-0">
+            Copyright © 2026
+            <a href="https://t.me/peenakz" target="_blank">PHEA NAK</a>. All
+            Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal -->
+    <div
+      class="modal fade"
+      id="rsvpModal"
+      tabindex="-1"
+      aria-labelledby="rsvpModalTitle"
+      aria-hidden="true"
+    >
+      <form id="rsvpForm" method="POST">
+        <div
+          class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down"
+        >
+          <div class="modal-content rounded-4 shadow px-3">
+            <!-- Header -->
+            <div class="modal-header border-0 pb-0">
+              <h4 class="modal-title fw-semibold" id="rsvpModalTitle">
+                💍 Wedding RSVP
+              </h4>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+              ></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body pt-2">
+              <p class="text-muted mb-4">
+                We are honored to have you with us on our special day.
+              </p>
+
+              <!-- Name -->
+              <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input
+                  type="text"
+                  name="fullName"
+                  class="form-control form-control-lg"
+                  placeholder="Enter your name"
+                />
+              </div>
+
+              <!-- Email -->
+              <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  name="email"
+                  class="form-control form-control-lg"
+                  placeholder="example@email.com"
+                />
+              </div>
+
+              <!-- Phone -->
+              <div class="mb-4">
+                <label class="form-label">Phone Number</label>
+                <input
+                  type="number"
+                  name="phone"
+                  id="phoneDisplay"
+                  class="form-control form-control-lg"
+                  value="+855 "
+                  placeholder="+855 xxx xxx xxx"
+                />
+              </div>
+
+              <!-- Attendance -->
+              <div class="mb-4">
+                <label class="form-label fw-semibold mb-2">
+                  Will you attend the wedding?
+                </label>
+
+                <div class="d-flex gap-3 flex-wrap">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="attendance"
+                      id="attendYes"
+                      value="yes"
+                      checked
+                    />
+                    <label class="form-check-label" for="attendYes">
+                      ❤️ Absolutely Yes
+                    </label>
+                  </div>
+
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="attendance"
+                      id="attendNo"
+                      value="no"
+                    />
+                    <label class="form-check-label" for="attendNo">
+                      😔 Unfortunately No
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Guests -->
+              <div class="mb-3">
+                <label class="form-label fw-semibold mb-2">
+                  Number of Guests
+                </label>
+
+                <div class="d-flex gap-3 flex-wrap">
+                  <div class="form-check">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="guests"
+                      id="guest0"
+                      value="0"
+                      checked
+                    />
+                    <label class="form-check-label" for="guest0"
+                      >No Guests</label
+                    >
+                  </div>
+
+                  <div class="form-check me-2">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="guests"
+                      id="guest1"
+                      value="1"
+                    />
+                    <label class="form-check-label" for="guest1">+1</label>
+                  </div>
+
+                  <div class="form-check me-2">
+                    <input
+                      class="form-check-input"
+                      type="radio"
+                      name="guests"
+                      id="guest2"
+                      value="2"
+                    />
+                    <label class="form-check-label" for="guest2">+2</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer border-0 pt-0">
+              <button
+                type="button"
+                class="btn btn-secondary px-4"
+                data-bs-dismiss="modal"
+              >
+                Cancel
+              </button>
+              <button type="submit" class="btn btn-primary px-4">Submit</button>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- ============================================ -->
+    <!--              JAVASCRIPT FILES                -->
+    <!-- ============================================ -->
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Lightbox2 JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
