@@ -159,7 +159,6 @@ function getDeviceInfo() {
   
     const data = {
       fullName: form.fullName.value.trim(),
-      email: form.email.value.trim(),
       phone: form.phone.value.trim(),
       wish: form.wish.value.trim(),
       attendance: form.attendance.value,
