@@ -17,15 +17,15 @@ export async function handler(event) {
     // Insert RSVP
     const result = await client.query(
       `INSERT INTO rsvp 
-      (full_name, email, phone, attendance, guests, device, location, submitted_at)
+      (full_name, phone, attendance, guests, wish, device, location, submitted_at)
       VALUES ($1,$2,$3,$4,$5,$6,$7,$8)
       RETURNING id`,
       [
         data.fullName,
-        data.email,
         data.phone,
         data.attendance,
         data.guests,
+        data.wish,
         JSON.stringify(data.device),
         JSON.stringify(data.location),
         data.submittedAt

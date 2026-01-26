@@ -161,6 +161,7 @@ function getDeviceInfo() {
       fullName: form.fullName.value.trim(),
       email: form.email.value.trim(),
       phone: form.phone.value.trim(),
+      wish: form.wish.value.trim(),
       attendance: form.attendance.value,
       guests: Number(form.guests.value),
     };

@@ -1,1321 +1,1007 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nak & Sonat Wedding Invitation</title>
 
-    <!-- Favicon -->
-    <link rel="icon" href="photos/AI-icon1.png" type="image/x-icon" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nak & Sonat Wedding Invitation</title>
 
-    <!-- Bootstrap 5 CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+  <!-- Favicon -->
+  <link rel="icon" href="photos/AI-icon1.png" type="image/x-icon" />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
 
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
 
-    <!-- AOS (Animate on Scroll) CSS -->
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-    <!-- Swiper JS CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
+  <!-- AOS (Animate on Scroll) CSS -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 
-    <!-- Lightbox2 CSS -->
-    <link
-      href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css"
-      rel="stylesheet"
-    />
+  <!-- Swiper JS CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body class="loading" id="khmer">
-    <!-- ============================================ -->
-    <!--                  PRELOADER                   -->
-    <!-- ============================================ -->
-    <div class="loader-wrapper" id="loader">
-      <div class="loader-split-left"></div>
-      <div class="loader-split-right"></div>
-      <div class="loader-content">
-        <svg class="drawing-heart" viewBox="0 0 100 100">
-          <path d="M50,30 C10,10 10,60 50,90 C90,60 90,10 50,30 Z"></path>
-        </svg>
-        <div class="loader-text">ណ & ណ</div>
+  <!-- Lightbox2 CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="loading" id="khmer">
+  <!-- ============================================ -->
+  <!--                  PRELOADER                   -->
+  <!-- ============================================ -->
+  <div class="loader-wrapper" id="loader">
+    <div class="loader-split-left"></div>
+    <div class="loader-split-right"></div>
+    <div class="loader-content">
+      <svg class="drawing-heart" viewBox="0 0 100 100">
+        <path d="M50,30 C10,10 10,60 50,90 C90,60 90,10 50,30 Z"></path>
+      </svg>
+      <div class="loader-text">ណ & ណ</div>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!--                  NAVBAR                      -->
+  <!-- ============================================ -->
+  <nav class="navbar navbar-expand-lg mainNav fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">ណាក់ <span style="color: #b58c2c">&</span> សុណាត</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-expanded="false" onclick="toggleHamburger(this)">
+        <div class="hamburger-animated">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#">ទំព័រដើម</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              អាពាហ៍ពិពាហ៍
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+              <li>
+                <a class="dropdown-item" href="#story">ប្រវត្តិស្នេហា</a>
+              </li>
+              <li><a class="dropdown-item" href="#location">ទីតាំង</a></li>
+              <li><a class="dropdown-item" href="#events">កាលវិភាគ</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">កម្រងរូបភាព</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#rsvp">ការចូលរួម</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="index - En.html">EN</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!--               HERO SECTION                   -->
+  <!-- ============================================ -->
+  <section class="hero-section position-relative">
+    <div class="container">
+      <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+        <div class="hero-body">
+          <!-- <span class="pre-title">We're Getting Married</span> -->
+          <div class="wrap-name">
+            <div class="bg-name text-center justify-content-center">
+              <img src="icon/wrap-name-2.png" alt="Our Story" class="img-fluid" />
+              <h2 class="hero-title">
+                ណាក់ <span style="color: #b58c2c" class="mx-3">&</span> សុណាត
+              </h2>
+            </div>
+          </div>
+          <h3>សេចក្ដីអញ្ជើញក្នុងពិធីសិរីសួស្តីជ័យមង្គល</h3>
+          <p class="hero-text text-center">
+            យើងខ្ញុំមានកិត្តិយសសូមគោរពអញ្ជើញ ឯកឧត្តម លោកឧកញ៉ា លោកជំទាវ លោក
+            លោកស្រី អ្នកនាងកញ្ញា និងប្រិយមិត្តជិតឆ្ងាយទាំងអស់ ចូលរួមជាអធិបតី
+            និងជាភ្ញៀវកិត្តិយស ក្នុងពិធីសិរីសួស្តីជ័យមង្គលរបស់យើងខ្ញុំ
+            ដែលនឹងប្រារព្ធឡើងនៅថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦
+          </p>
+
+          <div class="countdown-container">
+            <div class="countdown-item">
+              <div class="countdown-number" id="days">00</div>
+              <div class="countdown-label">ថ្ងៃ</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-number" id="hours">00</div>
+              <div class="countdown-label">ម៉ោង</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-number" id="minutes">00</div>
+              <div class="countdown-label">នាទី</div>
+            </div>
+            <div class="countdown-item">
+              <div class="countdown-number" id="seconds">00</div>
+              <div class="countdown-label">វិនាទី</div>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <img src="icon/bar_footer.png" alt="Our Story" class="img-fluid footer-style" />
+          </div>
+        </div>
       </div>
     </div>
 
-    <!-- ============================================ -->
-    <!--                  NAVBAR                      -->
-    <!-- ============================================ -->
-    <nav class="navbar navbar-expand-lg mainNav fixed-top">
-      <div class="container-fluid">
-        <a class="navbar-brand" href="#"
-          >ណាក់ <span style="color: #b58c2c">&</span> សុណាត</a
-        >
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-expanded="false"
-          onclick="toggleHamburger(this)"
-        >
-          <div class="hamburger-animated">
-            <span></span>
-            <span></span>
-            <span></span>
+    <div class="mouse-scroll">
+      <div class="mouse">
+        <div class="mouse-wheel"></div>
+      </div>
+      <div class="scroll-text">SCROLL DOWN</div>
+    </div>
+
+    <div class="butterfly-animation">
+      <div class="butterfly">
+        <div class="wing left"></div>
+        <div class="wing right"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--              OUR STORY SECTION               -->
+  <!-- ============================================ -->
+  <section id="story" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6" data-aos="fade-right">
+          <img src="photos/SAI_2161.jpg" alt="Our Story" class="img-fluid story-img" />
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <div class="ps-lg-5 mt-5 mt-lg-0">
+            <h3 class="section-title">ប្រវត្តិស្នេហា</h3>
+            <p class="section-subtitle">រឿងរ៉ាវស្នេហារបស់យើង</p>
+            <p>
+              ការចាប់ផ្តើមដ៏សែនឆ្ងាយ ពួកយើងគឺជាអ្នកជិតខាងនឹងគ្នា
+              កាលពីវ័យកុមារភាព។ ខ្ញុំនៅចាំបានថា ពួកយើងធ្លាប់លេង
+              និងរៀនជាមួយគ្នានៅសាលាបឋមសិក្សារហូតដល់ថ្នាក់ទី៣
+              ជាពេលដែលនាងត្រូវផ្លាស់ទីលំនៅទៅឆ្ងាយ។ ចាប់តាំងពីពេលនោះមក
+              ពួកយើងក៏បាត់ដំណឹងពីគ្នាអស់រយៈពេលយ៉ាងយូរ ជិត ១៨ ឆ្នាំ។
+              ទោះបីជាជីវិតបានបន្តទៅមុខ
+              ហើយពួកយើងក្លាយជាត្រឹមតែការចងចាំដ៏សែនឆ្ងាយ
+              ប៉ុន្តែក្នុងចិត្តខ្ញុំតែងតែលួចឆ្ងល់ថា តើនាងសុខទុក្ខយ៉ាងណាដែរ។
+            </p>
+            <p>
+              ការជួបគ្នាជាថ្មីដោយចៃដន្យ រហូតដល់ថ្ងៃមួយ
+              ព្រហ្មលិខិតបាននាំឱ្យខ្ញុំជួបនាងម្តងទៀតដោយចៃដន្យបំផុត។ នៅពេលនោះ
+              ខ្ញុំបានទៅទិញសាឡាត់ត្រសក់ ហើយនាងគឺជាអ្នកលក់។
+              គ្រាន់តែបានឃើញនាងភ្លាម
+              អារម្មណ៍មួយបានធ្វើឱ្យខ្ញុំរំភើបញាប់ញ័រខ្ញុំមិនអាចដកខ្សែភ្នែកពីស្នាមញញឹមរបស់នាងបានឡើយ។
+              វាគឺជាស្នាមញញឹមដែលខ្ញុំធ្លាប់ស្គាល់
+              ប៉ុន្តែមានសម្រស់ស្រស់ស្អាតជាងអ្វីដែលខ្ញុំធ្លាប់ចងចាំកាលពីមុនទៅទៀត។
+            </p>
+            <p>
+              ពីការរាប់អាន ឆ្ពោះទៅរកការរួមវាសនា ពួកយើងបានចាប់ផ្ដើមសន្ទនាតាមរយៈ
+              Messenger ជាការជជែកគ្នាលេងធម្មតាៗ។ ប៉ុន្តែបន្តិចម្ដងៗ
+              ក្នុងរយៈពេលមួយឆ្នាំ ការសន្ទនាក៏កាន់តែស៊ីជម្រៅទៅៗ។
+              ខ្ញុំក៏បានដឹងថា
+              វត្តមានរបស់នាងគឺជាអ្វីដែលខ្ញុំនឹករំលឹកបំផុតក្នុងជីវិត។ ទីបំផុត
+              ពួកយើងក៏បានក្លាយជាគូស្នេហ៍ ហើយពេលនេះ
+              ពួកយើងកំពុងឈរនៅទីនេះជាមួយគ្នា
+              បន្ទាប់ពីពេលវេលាដែលបានបែកគ្នាអស់ជាច្រើនឆ្នាំ។
+            </p>
+            <p>
+              ការដឹងគុណចំពោះព្រហ្មលិខិត ជារឿយៗ ខ្ញុំតែងតែគិតថា
+              ជីវិតពិតជាមានភាពអាថ៌កំបាំង និងអស្ចារ្យណាស់។ ការជួបគ្នាដោយចៃដន្យ
+              ស្នាមញញឹមដ៏ទាក់ទាញ
+              និងការព្យាយាមតភ្ជាប់ទំនាក់ទំនងឡើងវិញអ្វីៗទាំងអស់នេះ
+              បាននាំឱ្យយើងមានថ្ងៃនេះ។ ខ្ញុំពិតជាមានចិត្តរំភើប
+              និងដឹងគុណជាទីបំផុត
+              ដែលផ្លូវជីវិតរបស់ពួកយើងបានត្រឡប់មកជួបគ្នាម្ដងទៀត។
+            </p>
+            <!-- <a href="#" class="btn btn-primary mt-3">Read More</a> -->
           </div>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" href="#">ទំព័រដើម</a>
-            </li>
-            <li class="nav-item dropdown">
-              <a
-                class="nav-link dropdown-toggle"
-                href="#"
-                id="navbarDropdown"
-                role="button"
-                data-bs-toggle="dropdown"
-                aria-expanded="false"
-              >
-                អាពាហ៍ពិពាហ៍
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--            MEET THE COUPLE SECTION           -->
+  <!-- ============================================ -->
+  <section id="couple" class="section-padding bg-light-pink">
+    <div class="container text-center">
+      <h3 class="section-title" data-aos="fade-up">
+        សូមណែនាំគូស្វាមីភរិយាថ្មី
+      </h3>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        វិញ្ញាណពីរ រួមគ្នាជាបេះដូងតែមួយ
+      </p>
+      <div class="row justify-content-center">
+        <!-- Groom -->
+        <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-right" data-aos-delay="200">
+          <div class="couple-card text-center">
+            <img src="photos/SAI_2234.jpg" alt="Groom" class="couple-img" />
+            <h3>ភា ណាក់</h3>
+            <h4>កូនកំលោះ</h4>
+            <p>
+              ជាអ្នកជំនាញអភិវឌ្ឍន៍បច្ចេកវិទ្យានៅពេលថ្ងៃ
+              និងជាអ្នកបង្កើតក្តីស្រមៃដ៏រ៉ូមែនទិកនៅពេលរាត្រី។
+              លោកមានចំណូលចិត្តក្នុងការដោះស្រាយបញ្ហា និងបង្កើតថ្មី
+              ដើម្បីធ្វើឱ្យការរស់នៅកាន់តែមានភាពងាយស្រួល។
+              ក្រៅពីការស្រឡាញ់បច្ចេកវិទ្យាទំនើប
+              លោកតែងតែស្រមៃចង់កសាងអនាគតមួយដែលពោរពេញដោយក្ដីស្រឡាញ់
+              និងស្នាមញញឹមជាមួយ សុណាត ជានិច្ច។
+            </p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/Preahreamz/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/_pnak___/" target="_blank"><i class="fab fa-instagram"></i></a>
+              <a href="https://t.me/peenakz/" target="_blank"><i class="fab fa-telegram"></i></a>
+              <a href="https://www.tiktok.com/@pnak___/" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+        <!-- Bride -->
+        <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
+          <div class="couple-card text-center">
+            <img src="photos/SAI_2214.jpg" alt="Bride" class="couple-img" />
+            <h3>ធឿន សុណាត</h3>
+            <h4>កូនក្រមុំ</h4>
+            <p>
+              ជានារីបុគ្គលិកធនាគារម្នាក់ ដែលពោរពេញដោយភាពឧស្សាហ៍ព្យាយាម
+              និងមានចិត្តមេត្តាកក់ក្តៅ។ សម្រាប់នាង ការយកចិត្តទុកដាក់
+              និងការទទួលខុសត្រូវខ្ពស់ គឺជាតម្លៃស្នូលនៃជីវិត។
+              ការដែលបានរស់នៅក្បែរគេហដ្ឋានរបស់ណាក់ (ឬ "ភក្រ្ត")
+              បានធ្វើឱ្យនាងមានអារម្មណ៍កក់ក្តៅ និងជិតស្និទ្ធដូចជាគ្រួសារតែមួយ។
+              នាងចូលចិត្តការសន្ទនាដែលស៊ីជម្រៅ មានន័យ
+              និងការរស់នៅដោយភាពសាមញ្ញបំផុត។
+            </p>
+            <div class="social-icons">
+              <a href="https://www.facebook.com/xex89648uc/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="https://www.instagram.com/sonatnat_/" target="_blank"><i class="fab fa-instagram"></i></a>
+              <a href="https://t.me/thoeurn_sonat/" target="_blank"><i class="fab fa-telegram"></i></a>
+              <a href="https://www.tiktok.com/@nnnnahh4/" target="_blank"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--            WEDDING PARTY SECTION             -->
+  <!-- ============================================ -->
+  <section id="party" class="section-padding">
+    <div class="container text-center">
+      <h3 class="section-title" data-aos="fade-up">
+        សេចក្ដីស្រឡាញ់ដែលបានរីកដុះដាល
+      </h3>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        ពីចំណងមិត្តភាព ប្រែជាសេចក្ដីស្នេហាដ៏ជ្រាលជ្រៅ ស្រស់បំព្រង និងអមតៈ
+      </p>
+
+      <!-- Swiper -->
+      <div class="swiper wedding-party-slider" data-aos="fade-up" data-aos-delay="200">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="party-member">
+              <img src="icon/2.png" alt="Bridesmaid" />
+              <h4>ជួបដំបូង</h4>
+              <p>១៣ មេសា ២០២៤</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="party-member">
+              <img src="icon/4.png" alt="Bridesmaid" />
+              <h4>ក្លាយជាគូស្នេហ៍</h4>
+              <p>០៨ មីនា ២០២៥</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="party-member">
+              <img src="icon/3.png" alt="Bridesmaid" />
+              <h4>ក្លាយជាគូដណ្តឹង</h4>
+              <p>២៧ កញ្ញា ២០២៥</p>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="party-member">
+              <img src="icon/married.png" alt="Bridesmaid" />
+              <h4>រៀបការ</h4>
+              <p>២១ កុម្ភៈ ២០២៦</p>
+            </div>
+          </div>
+        </div>
+        <!-- Add Pagination -->
+        <div class="swiper-pagination mt-4"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--              EVENTS SECTION                  -->
+  <!-- ============================================ -->
+  <section id="events" class="section-padding bg-light-pink">
+    <div class="container">
+      <div class="text-center">
+        <h3 class="section-title" data-aos="fade-up">
+          កម្មវិធីសិរីសួស្តីជ័យមង្គល
+        </h3>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          សូមអញ្ជើញចូលរួមអបអរសាទរជាមួយពួកយើងខ្ញុំ
+        </p>
+      </div>
+      <ul class="timeline">
+        <li data-aos="fade-right">
+          <div class="timeline-image">
+            <i class="fa-solid fa-apple-whole"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីហែជំនូន</h4>
+              <p class="subheading">
+                ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ០៧:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/betrothal_parade.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖ ការរៀបចំនូវភស្តុភារ ជំនូន និងគ្រឿងរណ្ដាប់ផ្សេងៗ
+                    មានដូចជា ផ្លែឈើ បង្អែម និងភេសជ្ជៈ
+                    ឆ្ពោះទៅកាន់គេហដ្ឋានខាងស្រី
+                    ដើម្បីបង្ហាញនូវការគោរពផ្ដល់កិត្តិយស
+                    និងជូនពរដល់គូស្រករឱ្យមានសុភមង្គល សម្បូរសប្បាយ។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-inverted" data-aos="fade-left">
+          <div class="timeline-image"><i class="fa-solid fa-ring"></i></div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីបំពាក់ចិញ្ចៀន</h4>
+              <p class="subheading">
+                ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១០:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/ring_exchange.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖ ជានិមិត្តរូបនៃសេចក្ដីស្រឡាញ់ដ៏អមតៈ ភាពស្មោះត្រង់
+                    និងការប្តេជ្ញាចិត្តកសាងគ្រួសារថ្មីជាមួយគ្នា។
+                    ចិញ្ចឹមតំណាងឱ្យចំណងស្នេហ៍គ្មានទីបញ្ចប់
+                    ដែលត្រូវបានបំពាក់នៅលើម្រាមនាងខាងឆ្វេង
+                    ដោយជឿថាមានសរសៃឈាមតភ្ជាប់ទៅកាន់បេះដូងផ្ទាល់។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li data-aos="fade-right">
+          <div class="timeline-image">
+            <i class="fa-solid fa-scissors"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីកាត់សក់បង្កក់សិរី</h4>
+              <p class="subheading">
+                ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៣:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/hair_cut.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖ ជាកិច្ចពិធីជម្រះអស់ចង្រៃឧបទ្រព
+                    និងរឿងរ៉ាវអវិជ្ជមានទាំងឡាយ ដើម្បីស្វាគមន៍នូវសិរីសួស្តី
+                    សុភមង្គល និងជីវិតថ្មីនៃគូស្វាមីភរិយា
+                    ស្របតាមប្រពៃណីខ្មែរដ៏រុងរឿង។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-inverted" data-aos="fade-left">
+          <div class="timeline-image">
+            <i class="fa-solid fa-hands-praying"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត</h4>
+              <p class="subheading">
+                ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៦:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/monk_blessing.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖ ដើម្បីបួងសួងសុំសេចក្ដីសុខ សេចក្ដីចម្រើន ភាពរឹងមាំ
+                    និងសន្តិភាពក្នុងផ្លូវចិត្ត ជូនដល់គូស្វាមីភរិយាថ្មី
+                    សម្រាប់ចាប់ផ្ដើមជីវិតគ្រួសារតទៅមុខ។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li data-aos="fade-right">
+          <div class="timeline-image"><i class="fa-solid fa-leaf"></i></div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីសំពះផ្ទឹម និងសងគុណ</h4>
+              <p class="subheading">
+                ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៧:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/kansla_cutting.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖
+                    ជាការបង្ហាញនូវកតញ្ញូតាធម៌ដ៏ជ្រាលជ្រៅចំពោះអ្នកមានគុណ
+                    ដែលបានចិញ្ចឹមបីបាច់ថែរក្សាបុត្រធីតាដោយក្ដីមេត្តា។
+                    នេះក៏ជាកិច្ចតបស្នងសងគុណថ្លៃទឹកដោះ
+                    និងការលះបង់គ្រប់បែបយ៉ាងរបស់មាតាបិតា
+                    ក្នុងថ្ងៃមង្គលការរបស់កូនៗ។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-inverted" data-aos="fade-right">
+          <div class="timeline-image">
+            <i class="fa-solid fa-hands-praying"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីយកពេលារាសី</h4>
+              <p class="subheading">
+                ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ០៦:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/morning.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖
+                    ជាកិច្ចពិធីតាមប្រពៃណីខ្មែរដែលរៀបចំឡើងដោយលោកអាចារ្យ
+                    ដើម្បីប្រកាសកាលបរិច្ឆេទ ថ្ងៃខែឆ្នាំកំណើតគូស្វាមីភរិយា
+                    និងពេលវេលាដ៏ល្អប្រកបដោយសិរីមង្គល។
+                    វាមានអត្ថន័យសំខាន់ក្នុងការសុំពរជ័យពីទេវតា
+                    ព្រលឹងដូនតាឱ្យកូនទាំងពីររស់នៅសុខសាន្ត
+                    ព្រមទាំងតំណាងឱ្យភាពសក្តិសមជាគូព្រេង។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li data-aos="fade-right">
+          <div class="timeline-image"><i class="fa-solid fa-ribbon"></i></div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ពិធីចងដៃ និងបាចផ្កាស្លា</h4>
+              <p class="subheading">
+                ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ៧:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/KnotTying.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    អត្ថន័យ៖ ជាកិច្ចប្រសិទ្ធពរជ័យដល់គូស្វាមីភរិយា ញាតិមិត្ត
+                    និងភ្ញៀវកិត្តិយស។ តាមរយៈការចងអំបោះសីមា
+                    និងការសូត្រមន្តពីលោកអាចារ្យ ឬព្រះសង្ឃ
+                    ដើម្បីបួងសួងសុំលាភសក្ការៈ ទ្រព្យសម្បត្តិ
+                    និងជោគជ័យក្នុងជីវិតអាពាហ៍ពិពាហ៍។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li class="timeline-inverted" data-aos="fade-right">
+          <div class="timeline-image">
+            <i class="fa-solid fa-people-group"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ការទទូលភ្ញៀវកិត្តិយស</h4>
+              <p class="subheading">
+                ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៧:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/Guest_Arrival.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    ជាឱកាសដ៏វិសេសវិសាលក្នុងការជួបជុំសាច់ញាតិ
+                    មិត្តភក្តិជិតឆ្ងាយ ដើម្បីអបអរសាទរ
+                    និងលើកកិត្តិយសដល់គូស្វាមីភរិយាថ្មី
+                    ព្រមទាំងក្រុមគ្រួសារទាំងសងខាង។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <li data-aos="fade-left">
+          <div class="timeline-image">
+            <i class="fa-solid fa-people-robbery"></i>
+          </div>
+          <div class="timeline-panel">
+            <div class="timeline-heading">
+              <h4>ការរាំលែងកម្សាន្ត</h4>
+              <p class="subheading">
+                ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ២០:០០
+              </p>
+            </div>
+            <div class="timeline-body">
+              <div class="row">
+                <div class="col-12 col-md-6 col-lg-6">
+                  <img src="icon/dance.png" alt="Groom" class="events-img" />
+                </div>
+                <div class="col-12 col-md-6 col-lg-6">
+                  <p>
+                    សូមអញ្ជើញចូល​រួម​ញ៉ាំ​អាហារ​ពេល​ល្ងាច​រាំ​លេង
+                    និងរួមគ្នាបង្កើតនូវកម្រងអនុស្សាវរីយ៍ដ៏ផ្អែមល្ហែម
+                    ក្នុងរាត្រីជ័យមង្គលនេះ។
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--              GALLERY SECTION                 -->
+  <!-- ============================================ -->
+  <section id="gallery" class="section-padding">
+    <div class="container">
+      <div class="text-center">
+        <h3 class="section-title" data-aos="fade-up">កម្រងរូបភាព</h3>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          អាល់ប៊ុមរូបភាពមុនអាពាហ៍ពិពាហ៍
+        </p>
+      </div>
+      <div class="row">
+
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in">
+          <a href="photos/SAI_1460.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_1460.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="100">
+          <a href="photos/SAI_1648.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_1648.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="200">
+          <a href="photos/H_G07599.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/H_G07599.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="300">
+          <a href="photos/H_G07691.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/H_G07691.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="400">
+          <a href="photos/SAI_2526.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_2526.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="500">
+          <a href="photos/SAI_2454.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_2454.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="300">
+          <a href="photos/SAI_2247.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_2247.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="400">
+          <a href="photos/SAI_2140.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_2140.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+        <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in" data-aos-delay="500">
+          <a href="photos/SAI_2091.jpg" data-lightbox="gallery" data-title="The Proposal">
+            <img src="photos/SAI_2091.jpg" class="img-fluid" alt="Gallery Image" />
+            <div class="overlay"><i class="fas fa-search-plus"></i></div>
+          </a>
+        </div>
+      </div>
+      <!-- <div class="text-center mt-4">
+          <a href="#" class="btn btn-primary">View Full Gallery</a>
+        </div> -->
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--                 RSVP SECTION                 -->
+  <!-- ============================================ -->
+  <section id="rsvp" class="section-padding rsvp-section">
+    <div class="overlay-bg"></div>
+    <div class="container text-center rsvp-content">
+      <h3 class="section-title" data-aos="fade-up">
+        យើងខ្ញុំស្នើសុំការបញ្ជាក់ពីការចូលរួមរបស់អ្នក
+      </h3>
+      <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+        សូមឆ្លើយតបមុនឬនៅថ្ងៃទី 21 ខែកុម្ភៈ ឆ្នាំ 2026
+      </p>
+      <p class="lead mb-4" data-aos="fade-up" data-aos-delay="200">
+        វត្តមានរបស់អ្នកនៅឯការប្រារព្ធពិធីនឹងមានតម្លៃយ៉ាងខ្លាំង។
+        តើ​យើង​អាច​មាន​ការ​ឆ្លើយ​តប​របស់​អ្នក​ទាក់​ទង​នឹង​ការ​ចូល​រួម​ដែរ​ឬ​ទេ?
+      </p>
+      <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#rsvpModal">
+        បញ្ជាក់ការចូលរួមទីនេះ
+      </button>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--            LOCATION SECTION             -->
+  <!-- ============================================ -->
+  <section id="location" class="section-padding">
+    <div class="container text-center">
+      <h3 class="section-title" data-aos="fade-up">ទីតាំងកម្មវិធី</h3>
+      <!-- <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          YOUR PRESENCE IS OUR PRESENT
+        </p> -->
+      <div class="row justify-content-center align-items-center g-4">
+        <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="300">
+          <div class="map-section">
+            <p class="map-address">📍 ខេត្តបាត់ដំបង</p>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3888.136486147657!2d103.14693899999999!3d12.963116999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU3JzQ3LjIiTiAxMDPCsDA4JzQ5LjAiRQ!5e0!3m2!1sen!2skh!4v1765957742029!5m2!1sen!2skh"
+                width="600" height="450" style="border: 0" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="direction-btn">
+              <a href="https://maps.app.goo.gl/uyYU12mMgGUEM36K8" target="_blank" class="btn btn-primary btn-lg">
+                ទៅកាន់ទីតាំង
               </a>
-              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <li>
-                  <a class="dropdown-item" href="#story">ប្រវត្តិស្នេហា</a>
-                </li>
-                <li><a class="dropdown-item" href="#location">ទីតាំង</a></li>
-                <li><a class="dropdown-item" href="#events">កាលវិភាគ</a></li>
-              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="400">
+          <div class="location-info">
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <h5>ទីកន្លែង</h5>
+              <p>ផ្ទះកូនក្រមុំ ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-location-dot"></i>
+              <h5>អាស័យដ្ឋាន</h5>
+              <p>
+                ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង ឃុំឈើទាល ស្រុកបាណន់
+                ខេត្តបាត់ដំបង
+              </p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-calendar-alt"></i>
+              <h5>កាលបរិច្ឆេទ</h5>
+              <p>ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-clock"></i>
+              <h5>ពេលវេលា</h5>
+              <p>ទទួលភ្ញៀវ៖ 5:00 PM - 10:00 PM</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-car"></i>
+              <h5>ចំណតរថយន្ត</h5>
+              <p>មានកន្លែងចតរថយន្តដោយឥតគិតថ្លៃនៅទីកន្លែង</p>
+            </div>
+
+            <div class="info-card">
+              <i class="fas fa-phone"></i>
+              <h5>ទំនាក់ទំនង</h5>
+              <p>+855 93 949 149</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--                 BLOG QR CODE SECTION                 -->
+  <!-- ============================================ -->
+  <section id="blog" class="section-padding bg-light-pink">
+    <div class="container">
+      <div class="text-center">
+        <h3 class="section-title" data-aos="fade-up">ចំណងដៃសិរីសួស្តី</h3>
+        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
+          លោកអ្នកអាចចូលរួមចងដៃតាមរយៈ KHQR ខាងក្រោម
+        </p>
+      </div>
+      <div class="row">
+        <div class="col-lg-6 col-md-6 col-12 mb-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card h-100 d-flex justify-content-center align-items-center">
+            <img src="photos/KHQRS.png" class="card-img-top khqr" alt="Blog Post 1" />
+          </div>
+        </div>
+        <div class="col-lg-6 col-md-6 col-12 mb-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="card h-100 d-flex justify-content-center align-items-center">
+            <img src="photos/KHQRR.png" class="card-img-top khqr" alt="Blog Post 1" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--                   FOOTER                     -->
+  <!-- ============================================ -->
+  <footer class="footer-main">
+    <div class="container">
+      <div class="row gy-5">
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-12">
+          <a href="#" class="footer-brand">ណាក់ & សុណាត</a>
+          <p class="mt-2">
+            សូមចូលរួមអបអរសាទរជាមួយពួកយើង
+            ក្នុងឱកាសនៃការចាប់ផ្ដើមដំណើរជីវិតថ្មីជាមួយគ្នា។
+            ពួកយើងពិតជាមានកិត្តិយស និងសេចក្ដីត្រេកអរជាទីបំផុត ចំពោះក្ដីស្រឡាញ់
+            និងការគាំទ្រពីសំណាក់ក្រុមគ្រួសារ ព្រមទាំងមិត្តភក្តិទាំងអស់។
+            សូមអរគុណដែលបានចូលរួមជាផ្នែកមួយនៃរឿងរ៉ាវស្នេហ៍ដ៏មានន័យរបស់ពួកយើង។
+          </p>
+          <div class="social-icons-footer mt-4">
+            <a href="https://www.facebook.com/Preahreamz/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/_pnak___/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://t.me/peenakz/" target="_blank"><i class="fab fa-telegram"></i></a>
+            <a href="https://www.tiktok.com/@pnak___/" target="_blank"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="col-lg-2 col-md-4 col-6">
+          <h5>តំណភ្ជាប់រហ័ស</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#story">ប្រវត្តិស្នេហា</a></li>
+            <li><a href="#events">ព្រឹត្តិការណ៍អាពាហ៍ពិពាហ៍</a></li>
+            <li><a href="#gallery">កម្រងរូបភាព</a></li>
+            <li><a href="#blog">ចងដៃ</a></li>
+          </ul>
+        </div>
+
+        <!-- The Wedding Section -->
+        <div class="col-lg-3 col-md-4 col-6">
+          <h5>អាពាហ៍ពិពាហ៍</h5>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#location">ទីកន្លែង</a></li>
+            <li><a href="#events">កាលវិភាគ</a></li>
+            <li><a href="#gallery">កម្រងរូបភាព</a></li>
+            <li><a href="#rsvp">បញ្ជាក់ពីការចូលរួម</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Info Section -->
+        <div class="col-lg-3 col-md-4">
+          <h5>ទាក់ទងមកយើងខ្ញុំ</h5>
+          <ul class="list-unstyled contact-info">
+            <li class="d-flex mb-3">
+              <i class="fas fa-map-marker-alt mt-1"></i>
+              <span>ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង ឃុំឈើទាល ស្រុកបាណន់
+                ខេត្តបាត់ដំបង</span>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#gallery">កម្រងរូបភាព</a>
+            <li class="d-flex mb-3">
+              <i class="fas fa-envelope mt-1"></i>
+              <a href="mailto:hello@jamesandjane.com" class="text-white text-decoration-none">pheanak69@gmail.com</a>
             </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#rsvp">ការចូលរួម</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="index - En.html">EN</a>
+            <li class="d-flex">
+              <i class="fas fa-phone mt-1"></i>
+              <a href="tel:+1234567890" class="text-white text-decoration-none">+855 93 949 149</a>
             </li>
           </ul>
         </div>
       </div>
-    </nav>
-
-    <!-- ============================================ -->
-    <!--               HERO SECTION                   -->
-    <!-- ============================================ -->
-    <section class="hero-section position-relative">
-      <div class="container">
-        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
-          <div class="hero-body">
-            <!-- <span class="pre-title">We're Getting Married</span> -->
-            <div class="wrap-name">
-              <div class="bg-name text-center justify-content-center">
-                <img
-                  src="icon/wrap-name-2.png"
-                  alt="Our Story"
-                  class="img-fluid"
-                />
-                <h2 class="hero-title">
-                  ណាក់ <span style="color: #b58c2c" class="mx-3">&</span> សុណាត
-                </h2>
-              </div>
-            </div>
-            <h3>សេចក្ដីអញ្ជើញក្នុងពិធីសិរីសួស្តីជ័យមង្គល</h3>
-            <p class="hero-text text-center">
-              យើងខ្ញុំមានកិត្តិយសសូមគោរពអញ្ជើញ ឯកឧត្តម លោកឧកញ៉ា លោកជំទាវ លោក
-              លោកស្រី អ្នកនាងកញ្ញា និងប្រិយមិត្តជិតឆ្ងាយទាំងអស់ ចូលរួមជាអធិបតី
-              និងជាភ្ញៀវកិត្តិយស ក្នុងពិធីសិរីសួស្តីជ័យមង្គលរបស់យើងខ្ញុំ
-              ដែលនឹងប្រារព្ធឡើងនៅថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦
-            </p>
-
-            <div class="countdown-container">
-              <div class="countdown-item">
-                <div class="countdown-number" id="days">00</div>
-                <div class="countdown-label">ថ្ងៃ</div>
-              </div>
-              <div class="countdown-item">
-                <div class="countdown-number" id="hours">00</div>
-                <div class="countdown-label">ម៉ោង</div>
-              </div>
-              <div class="countdown-item">
-                <div class="countdown-number" id="minutes">00</div>
-                <div class="countdown-label">នាទី</div>
-              </div>
-              <div class="countdown-item">
-                <div class="countdown-number" id="seconds">00</div>
-                <div class="countdown-label">វិនាទី</div>
-              </div>
-            </div>
-
-            <div class="btn-group">
-              <img
-                src="icon/bar_footer.png"
-                alt="Our Story"
-                class="img-fluid footer-style"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="mouse-scroll">
-        <div class="mouse">
-          <div class="mouse-wheel"></div>
-        </div>
-        <div class="scroll-text">SCROLL DOWN</div>
-      </div>
-
-      <div class="butterfly-animation">
-        <div class="butterfly">
-          <div class="wing left"></div>
-          <div class="wing right"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--              OUR STORY SECTION               -->
-    <!-- ============================================ -->
-    <section id="story" class="section-padding">
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6" data-aos="fade-right">
-            <img
-              src="photos/SAI_2161.jpg"
-              alt="Our Story"
-              class="img-fluid story-img"
-            />
-          </div>
-          <div class="col-lg-6" data-aos="fade-left">
-            <div class="ps-lg-5 mt-5 mt-lg-0">
-              <h3 class="section-title">ប្រវត្តិស្នេហា</h3>
-              <p class="section-subtitle">រឿងរ៉ាវស្នេហារបស់យើង</p>
-              <p>
-                ការចាប់ផ្តើមដ៏សែនឆ្ងាយ ពួកយើងគឺជាអ្នកជិតខាងនឹងគ្នា
-                កាលពីវ័យកុមារភាព។ ខ្ញុំនៅចាំបានថា ពួកយើងធ្លាប់លេង
-                និងរៀនជាមួយគ្នានៅសាលាបឋមសិក្សារហូតដល់ថ្នាក់ទី៣
-                ជាពេលដែលនាងត្រូវផ្លាស់ទីលំនៅទៅឆ្ងាយ។ ចាប់តាំងពីពេលនោះមក
-                ពួកយើងក៏បាត់ដំណឹងពីគ្នាអស់រយៈពេលយ៉ាងយូរ ជិត ១៨ ឆ្នាំ។
-                ទោះបីជាជីវិតបានបន្តទៅមុខ
-                ហើយពួកយើងក្លាយជាត្រឹមតែការចងចាំដ៏សែនឆ្ងាយ
-                ប៉ុន្តែក្នុងចិត្តខ្ញុំតែងតែលួចឆ្ងល់ថា តើនាងសុខទុក្ខយ៉ាងណាដែរ។
-              </p>
-              <p>
-                ការជួបគ្នាជាថ្មីដោយចៃដន្យ រហូតដល់ថ្ងៃមួយ
-                ព្រហ្មលិខិតបាននាំឱ្យខ្ញុំជួបនាងម្តងទៀតដោយចៃដន្យបំផុត។ នៅពេលនោះ
-                ខ្ញុំបានទៅទិញសាឡាត់ត្រសក់ ហើយនាងគឺជាអ្នកលក់។
-                គ្រាន់តែបានឃើញនាងភ្លាម
-                អារម្មណ៍មួយបានធ្វើឱ្យខ្ញុំរំភើបញាប់ញ័រខ្ញុំមិនអាចដកខ្សែភ្នែកពីស្នាមញញឹមរបស់នាងបានឡើយ។
-                វាគឺជាស្នាមញញឹមដែលខ្ញុំធ្លាប់ស្គាល់
-                ប៉ុន្តែមានសម្រស់ស្រស់ស្អាតជាងអ្វីដែលខ្ញុំធ្លាប់ចងចាំកាលពីមុនទៅទៀត។
-              </p>
-              <p>
-                ពីការរាប់អាន ឆ្ពោះទៅរកការរួមវាសនា ពួកយើងបានចាប់ផ្ដើមសន្ទនាតាមរយៈ
-                Messenger ជាការជជែកគ្នាលេងធម្មតាៗ។ ប៉ុន្តែបន្តិចម្ដងៗ
-                ក្នុងរយៈពេលមួយឆ្នាំ ការសន្ទនាក៏កាន់តែស៊ីជម្រៅទៅៗ។
-                ខ្ញុំក៏បានដឹងថា
-                វត្តមានរបស់នាងគឺជាអ្វីដែលខ្ញុំនឹករំលឹកបំផុតក្នុងជីវិត។ ទីបំផុត
-                ពួកយើងក៏បានក្លាយជាគូស្នេហ៍ ហើយពេលនេះ
-                ពួកយើងកំពុងឈរនៅទីនេះជាមួយគ្នា
-                បន្ទាប់ពីពេលវេលាដែលបានបែកគ្នាអស់ជាច្រើនឆ្នាំ។
-              </p>
-              <p>
-                ការដឹងគុណចំពោះព្រហ្មលិខិត ជារឿយៗ ខ្ញុំតែងតែគិតថា
-                ជីវិតពិតជាមានភាពអាថ៌កំបាំង និងអស្ចារ្យណាស់។ ការជួបគ្នាដោយចៃដន្យ
-                ស្នាមញញឹមដ៏ទាក់ទាញ
-                និងការព្យាយាមតភ្ជាប់ទំនាក់ទំនងឡើងវិញអ្វីៗទាំងអស់នេះ
-                បាននាំឱ្យយើងមានថ្ងៃនេះ។ ខ្ញុំពិតជាមានចិត្តរំភើប
-                និងដឹងគុណជាទីបំផុត
-                ដែលផ្លូវជីវិតរបស់ពួកយើងបានត្រឡប់មកជួបគ្នាម្ដងទៀត។
-              </p>
-              <!-- <a href="#" class="btn btn-primary mt-3">Read More</a> -->
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--            MEET THE COUPLE SECTION           -->
-    <!-- ============================================ -->
-    <section id="couple" class="section-padding bg-light-pink">
-      <div class="container text-center">
-        <h3 class="section-title" data-aos="fade-up">
-          សូមណែនាំគូស្វាមីភរិយាថ្មី
-        </h3>
-        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          វិញ្ញាណពីរ រួមគ្នាជាបេះដូងតែមួយ
-        </p>
-        <div class="row justify-content-center">
-          <!-- Groom -->
-          <div
-            class="col-lg-5 mb-5 mb-lg-0"
-            data-aos="fade-right"
-            data-aos-delay="200"
-          >
-            <div class="couple-card text-center">
-              <img src="photos/SAI_2234.jpg" alt="Groom" class="couple-img" />
-              <h3>ភា ណាក់</h3>
-              <h4>កូនកំលោះ</h4>
-              <p>
-                ជាអ្នកជំនាញអភិវឌ្ឍន៍បច្ចេកវិទ្យានៅពេលថ្ងៃ
-                និងជាអ្នកបង្កើតក្តីស្រមៃដ៏រ៉ូមែនទិកនៅពេលរាត្រី។
-                លោកមានចំណូលចិត្តក្នុងការដោះស្រាយបញ្ហា និងបង្កើតថ្មី
-                ដើម្បីធ្វើឱ្យការរស់នៅកាន់តែមានភាពងាយស្រួល។
-                ក្រៅពីការស្រឡាញ់បច្ចេកវិទ្យាទំនើប
-                លោកតែងតែស្រមៃចង់កសាងអនាគតមួយដែលពោរពេញដោយក្ដីស្រឡាញ់
-                និងស្នាមញញឹមជាមួយ សុណាត ជានិច្ច។
-              </p>
-              <div class="social-icons">
-                <a href="https://www.facebook.com/Preahreamz/" target="_blank"
-                  ><i class="fa-brands fa-facebook-f"></i
-                ></a>
-                <a href="https://www.instagram.com/_pnak___/" target="_blank"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-                <a href="https://t.me/peenakz/" target="_blank"
-                  ><i class="fab fa-telegram"></i
-                ></a>
-                <a href="https://www.tiktok.com/@pnak___/" target="_blank"
-                  ><i class="fab fa-tiktok"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-          <!-- Bride -->
-          <div class="col-lg-5" data-aos="fade-left" data-aos-delay="200">
-            <div class="couple-card text-center">
-              <img src="photos/SAI_2214.jpg" alt="Bride" class="couple-img" />
-              <h3>ធឿន សុណាត</h3>
-              <h4>កូនក្រមុំ</h4>
-              <p>
-                ជានារីបុគ្គលិកធនាគារម្នាក់ ដែលពោរពេញដោយភាពឧស្សាហ៍ព្យាយាម
-                និងមានចិត្តមេត្តាកក់ក្តៅ។ សម្រាប់នាង ការយកចិត្តទុកដាក់
-                និងការទទួលខុសត្រូវខ្ពស់ គឺជាតម្លៃស្នូលនៃជីវិត។
-                ការដែលបានរស់នៅក្បែរគេហដ្ឋានរបស់ណាក់ (ឬ "ភក្រ្ត")
-                បានធ្វើឱ្យនាងមានអារម្មណ៍កក់ក្តៅ និងជិតស្និទ្ធដូចជាគ្រួសារតែមួយ។
-                នាងចូលចិត្តការសន្ទនាដែលស៊ីជម្រៅ មានន័យ
-                និងការរស់នៅដោយភាពសាមញ្ញបំផុត។
-              </p>
-              <div class="social-icons">
-                <a href="https://www.facebook.com/xex89648uc/" target="_blank"
-                  ><i class="fa-brands fa-facebook-f"></i
-                ></a>
-                <a href="https://www.instagram.com/sonatnat_/" target="_blank"
-                  ><i class="fab fa-instagram"></i
-                ></a>
-                <a href="https://t.me/thoeurn_sonat/" target="_blank"
-                  ><i class="fab fa-telegram"></i
-                ></a>
-                <a href="https://www.tiktok.com/@nnnnahh4/" target="_blank"
-                  ><i class="fab fa-tiktok"></i
-                ></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--            WEDDING PARTY SECTION             -->
-    <!-- ============================================ -->
-    <section id="party" class="section-padding">
-      <div class="container text-center">
-        <h3 class="section-title" data-aos="fade-up">
-          សេចក្ដីស្រឡាញ់ដែលបានរីកដុះដាល
-        </h3>
-        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          ពីចំណងមិត្តភាព ប្រែជាសេចក្ដីស្នេហាដ៏ជ្រាលជ្រៅ ស្រស់បំព្រង និងអមតៈ
-        </p>
-
-        <!-- Swiper -->
-        <div
-          class="swiper wedding-party-slider"
-          data-aos="fade-up"
-          data-aos-delay="200"
-        >
-          <div class="swiper-wrapper">
-            <div class="swiper-slide">
-              <div class="party-member">
-                <img src="icon/2.png" alt="Bridesmaid" />
-                <h4>ជួបដំបូង</h4>
-                <p>១៣ មេសា ២០២៤</p>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="party-member">
-                <img src="icon/4.png" alt="Bridesmaid" />
-                <h4>ក្លាយជាគូស្នេហ៍</h4>
-                <p>២៦ មករា ២០២៥</p>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="party-member">
-                <img src="icon/3.png" alt="Bridesmaid" />
-                <h4>ក្លាយជាគូដណ្តឹង</h4>
-                <p>២៧ កញ្ញា ២០២៥</p>
-              </div>
-            </div>
-            <div class="swiper-slide">
-              <div class="party-member">
-                <img src="icon/married.png" alt="Bridesmaid" />
-                <h4>រៀបការ</h4>
-                <p>២១ កុម្ភៈ ២០២៦</p>
-              </div>
-            </div>
-          </div>
-          <!-- Add Pagination -->
-          <div class="swiper-pagination mt-4"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--              EVENTS SECTION                  -->
-    <!-- ============================================ -->
-    <section id="events" class="section-padding bg-light-pink">
-      <div class="container">
-        <div class="text-center">
-          <h3 class="section-title" data-aos="fade-up">
-            កម្មវិធីសិរីសួស្តីជ័យមង្គល
-          </h3>
-          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-            សូមអញ្ជើញចូលរួមអបអរសាទរជាមួយពួកយើងខ្ញុំ
-          </p>
-        </div>
-        <ul class="timeline">
-          <li data-aos="fade-right">
-            <div class="timeline-image">
-              <i class="fa-solid fa-apple-whole"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីហែជំនូន</h4>
-                <p class="subheading">
-                  ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ០៧:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/betrothal_parade.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖ ការរៀបចំនូវភស្តុភារ ជំនូន និងគ្រឿងរណ្ដាប់ផ្សេងៗ
-                      មានដូចជា ផ្លែឈើ បង្អែម និងភេសជ្ជៈ
-                      ឆ្ពោះទៅកាន់គេហដ្ឋានខាងស្រី
-                      ដើម្បីបង្ហាញនូវការគោរពផ្ដល់កិត្តិយស
-                      និងជូនពរដល់គូស្រករឱ្យមានសុភមង្គល សម្បូរសប្បាយ។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="timeline-inverted" data-aos="fade-left">
-            <div class="timeline-image"><i class="fa-solid fa-ring"></i></div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីបំពាក់ចិញ្ចៀន</h4>
-                <p class="subheading">
-                  ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១០:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/ring_exchange.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖ ជានិមិត្តរូបនៃសេចក្ដីស្រឡាញ់ដ៏អមតៈ ភាពស្មោះត្រង់
-                      និងការប្តេជ្ញាចិត្តកសាងគ្រួសារថ្មីជាមួយគ្នា។
-                      ចិញ្ចឹមតំណាងឱ្យចំណងស្នេហ៍គ្មានទីបញ្ចប់
-                      ដែលត្រូវបានបំពាក់នៅលើម្រាមនាងខាងឆ្វេង
-                      ដោយជឿថាមានសរសៃឈាមតភ្ជាប់ទៅកាន់បេះដូងផ្ទាល់។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li data-aos="fade-right">
-            <div class="timeline-image">
-              <i class="fa-solid fa-scissors"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីកាត់សក់បង្កក់សិរី</h4>
-                <p class="subheading">
-                  ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៣:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/hair_cut.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖ ជាកិច្ចពិធីជម្រះអស់ចង្រៃឧបទ្រព
-                      និងរឿងរ៉ាវអវិជ្ជមានទាំងឡាយ ដើម្បីស្វាគមន៍នូវសិរីសួស្តី
-                      សុភមង្គល និងជីវិតថ្មីនៃគូស្វាមីភរិយា
-                      ស្របតាមប្រពៃណីខ្មែរដ៏រុងរឿង។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="timeline-inverted" data-aos="fade-left">
-            <div class="timeline-image">
-              <i class="fa-solid fa-hands-praying"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីសូត្រមន្តចម្រើនព្រះបរិត្ត</h4>
-                <p class="subheading">
-                  ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៦:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/monk_blessing.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖ ដើម្បីបួងសួងសុំសេចក្ដីសុខ សេចក្ដីចម្រើន ភាពរឹងមាំ
-                      និងសន្តិភាពក្នុងផ្លូវចិត្ត ជូនដល់គូស្វាមីភរិយាថ្មី
-                      សម្រាប់ចាប់ផ្ដើមជីវិតគ្រួសារតទៅមុខ។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li data-aos="fade-right">
-            <div class="timeline-image"><i class="fa-solid fa-leaf"></i></div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីសំពះផ្ទឹម និងសងគុណ</h4>
-                <p class="subheading">
-                  ថ្ងៃសុក្រ ទី២០ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៧:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/kansla_cutting.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖
-                      ជាការបង្ហាញនូវកតញ្ញូតាធម៌ដ៏ជ្រាលជ្រៅចំពោះអ្នកមានគុណ
-                      ដែលបានចិញ្ចឹមបីបាច់ថែរក្សាបុត្រធីតាដោយក្ដីមេត្តា។
-                      នេះក៏ជាកិច្ចតបស្នងសងគុណថ្លៃទឹកដោះ
-                      និងការលះបង់គ្រប់បែបយ៉ាងរបស់មាតាបិតា
-                      ក្នុងថ្ងៃមង្គលការរបស់កូនៗ។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="timeline-inverted" data-aos="fade-right">
-            <div class="timeline-image">
-              <i class="fa-solid fa-hands-praying"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីយកពេលារាសី</h4>
-                <p class="subheading">
-                  ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ០៦:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/morning.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖
-                      ជាកិច្ចពិធីតាមប្រពៃណីខ្មែរដែលរៀបចំឡើងដោយលោកអាចារ្យ
-                      ដើម្បីប្រកាសកាលបរិច្ឆេទ ថ្ងៃខែឆ្នាំកំណើតគូស្វាមីភរិយា
-                      និងពេលវេលាដ៏ល្អប្រកបដោយសិរីមង្គល។
-                      វាមានអត្ថន័យសំខាន់ក្នុងការសុំពរជ័យពីទេវតា
-                      ព្រលឹងដូនតាឱ្យកូនទាំងពីររស់នៅសុខសាន្ត
-                      ព្រមទាំងតំណាងឱ្យភាពសក្តិសមជាគូព្រេង។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li data-aos="fade-right">
-            <div class="timeline-image"><i class="fa-solid fa-ribbon"></i></div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ពិធីចងដៃ និងបាចផ្កាស្លា</h4>
-                <p class="subheading">
-                  ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ៧:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/KnotTying.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      អត្ថន័យ៖ ជាកិច្ចប្រសិទ្ធពរជ័យដល់គូស្វាមីភរិយា ញាតិមិត្ត
-                      និងភ្ញៀវកិត្តិយស។ តាមរយៈការចងអំបោះសីមា
-                      និងការសូត្រមន្តពីលោកអាចារ្យ ឬព្រះសង្ឃ
-                      ដើម្បីបួងសួងសុំលាភសក្ការៈ ទ្រព្យសម្បត្តិ
-                      និងជោគជ័យក្នុងជីវិតអាពាហ៍ពិពាហ៍។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="timeline-inverted" data-aos="fade-right">
-            <div class="timeline-image">
-              <i class="fa-solid fa-people-group"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ការទទូលភ្ញៀវកិត្តិយស</h4>
-                <p class="subheading">
-                  ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ១៧:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img
-                      src="icon/Guest_Arrival.png"
-                      alt="Groom"
-                      class="events-img"
-                    />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      ជាឱកាសដ៏វិសេសវិសាលក្នុងការជួបជុំសាច់ញាតិ
-                      មិត្តភក្តិជិតឆ្ងាយ ដើម្បីអបអរសាទរ
-                      និងលើកកិត្តិយសដល់គូស្វាមីភរិយាថ្មី
-                      ព្រមទាំងក្រុមគ្រួសារទាំងសងខាង។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li data-aos="fade-left">
-            <div class="timeline-image">
-              <i class="fa-solid fa-people-robbery"></i>
-            </div>
-            <div class="timeline-panel">
-              <div class="timeline-heading">
-                <h4>ការរាំលែងកម្សាន្ត</h4>
-                <p class="subheading">
-                  ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦ | ២០:០០
-                </p>
-              </div>
-              <div class="timeline-body">
-                <div class="row">
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <img src="icon/dance.png" alt="Groom" class="events-img" />
-                  </div>
-                  <div class="col-12 col-md-6 col-lg-6">
-                    <p>
-                      សូមអញ្ជើញចូល​រួម​ញ៉ាំ​អាហារ​ពេល​ល្ងាច​រាំ​លេង
-                      និងរួមគ្នាបង្កើតនូវកម្រងអនុស្សាវរីយ៍ដ៏ផ្អែមល្ហែម
-                      ក្នុងរាត្រីជ័យមង្គលនេះ។
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--              GALLERY SECTION                 -->
-    <!-- ============================================ -->
-    <section id="gallery" class="section-padding">
-      <div class="container">
-        <div class="text-center">
-          <h3 class="section-title" data-aos="fade-up">កម្រងរូបភាព</h3>
-          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-            អាល់ប៊ុមរូបភាពមុនអាពាហ៍ពិពាហ៍
-          </p>
-        </div>
-        <div class="row">
-          <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in">
-            <a
-              href="photos/SAI_1460.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_1460.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="100"
-          >
-            <a
-              href="photos/SAI_1648.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_1648.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="200"
-          >
-            <a
-              href="photos/H_G07599.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/H_G07599.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="300"
-          >
-            <a
-              href="photos/H_G07668.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/H_G07668.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="400"
-          >
-            <a
-              href="photos/SAI_2526.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_2526.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="500"
-          >
-            <a
-              href="photos/SAI_2556.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_2556.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="300"
-          >
-            <a
-              href="photos/SAI_1949.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_1949.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="400"
-          >
-            <a
-              href="photos/SAI_2140.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_2140.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-          <div
-            class="col-md-4 col-sm-6 gallery-item"
-            data-aos="zoom-in"
-            data-aos-delay="500"
-          >
-            <a
-              href="photos/SAI_1966.jpg"
-              data-lightbox="gallery"
-              data-title="The Proposal"
-            >
-              <img
-                src="photos/SAI_1966.jpg"
-                class="img-fluid"
-                alt="Gallery Image"
-              />
-              <div class="overlay"><i class="fas fa-search-plus"></i></div>
-            </a>
-          </div>
-        </div>
-        <!-- <div class="text-center mt-4">
-          <a href="#" class="btn btn-primary">View Full Gallery</a>
-        </div> -->
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--                 RSVP SECTION                 -->
-    <!-- ============================================ -->
-    <section id="rsvp" class="section-padding rsvp-section">
-      <div class="overlay-bg"></div>
-      <div class="container text-center rsvp-content">
-        <h3 class="section-title" data-aos="fade-up">
-          យើងខ្ញុំស្នើសុំការបញ្ជាក់ពីការចូលរួមរបស់អ្នក
-        </h3>
-        <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          សូមឆ្លើយតបមុនឬនៅថ្ងៃទី 21 ខែកុម្ភៈ ឆ្នាំ 2026
-        </p>
-        <p class="lead mb-4" data-aos="fade-up" data-aos-delay="200">
-          វត្តមានរបស់អ្នកនៅឯការប្រារព្ធពិធីនឹងមានតម្លៃយ៉ាងខ្លាំង។
-          តើ​យើង​អាច​មាន​ការ​ឆ្លើយ​តប​របស់​អ្នក​ទាក់​ទង​នឹង​ការ​ចូល​រួម​ដែរ​ឬ​ទេ?
-        </p>
-        <button
-          type="button"
-          class="btn btn-primary btn-lg"
-          data-bs-toggle="modal"
-          data-bs-target="#rsvpModal"
-        >
-          បញ្ជាក់ការចូលរួមទីនេះ
-        </button>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--            LOCATION SECTION             -->
-    <!-- ============================================ -->
-    <section id="location" class="section-padding">
-      <div class="container text-center">
-        <h3 class="section-title" data-aos="fade-up">ទីតាំងកម្មវិធី</h3>
-        <!-- <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-          YOUR PRESENCE IS OUR PRESENT
-        </p> -->
-        <div class="row justify-content-center align-items-center g-4">
-          <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="300">
-            <div class="map-section">
-              <p class="map-address">📍 ខេត្តបាត់ដំបង</p>
-              <div class="map-container">
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3888.136486147657!2d103.14693899999999!3d12.963116999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDU3JzQ3LjIiTiAxMDPCsDA4JzQ5LjAiRQ!5e0!3m2!1sen!2skh!4v1765957742029!5m2!1sen!2skh"
-                  width="600"
-                  height="450"
-                  style="border: 0"
-                  allowfullscreen=""
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
-              <div class="direction-btn">
-                <a
-                  href="https://maps.app.goo.gl/uyYU12mMgGUEM36K8"
-                  target="_blank"
-                  class="btn btn-primary btn-lg"
-                >
-                  ទៅកាន់ទីតាំង
-                </a>
-              </div>
-            </div>
-          </div>
-          <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="400">
-            <div class="location-info">
-              <div class="info-card">
-                <i class="fas fa-map-marker-alt"></i>
-                <h5>ទីកន្លែង</h5>
-                <p>ផ្ទះកូនក្រមុំ ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង</p>
-              </div>
-
-              <div class="info-card">
-                <i class="fas fa-location-dot"></i>
-                <h5>អាស័យដ្ឋាន</h5>
-                <p>
-                  ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង ឃុំឈើទាល ស្រុកបាណន់
-                  ខេត្តបាត់ដំបង
-                </p>
-              </div>
-
-              <div class="info-card">
-                <i class="fas fa-calendar-alt"></i>
-                <h5>កាលបរិច្ឆេទ</h5>
-                <p>ថ្ងៃសៅរ៍ ទី២១ ខែកុម្ភៈ ឆ្នាំ២០២៦</p>
-              </div>
-
-              <div class="info-card">
-                <i class="fas fa-clock"></i>
-                <h5>ពេលវេលា</h5>
-                <p>ទទួលភ្ញៀវ៖ 5:00 PM - 10:00 PM</p>
-              </div>
-
-              <div class="info-card">
-                <i class="fas fa-car"></i>
-                <h5>ចំណតរថយន្ត</h5>
-                <p>មានកន្លែងចតរថយន្តដោយឥតគិតថ្លៃនៅទីកន្លែង</p>
-              </div>
-
-              <div class="info-card">
-                <i class="fas fa-phone"></i>
-                <h5>ទំនាក់ទំនង</h5>
-                <p>+855 93 949 149</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--                 BLOG QR CODE SECTION                 -->
-    <!-- ============================================ -->
-    <section id="blog" class="section-padding bg-light-pink">
-      <div class="container">
-        <div class="text-center">
-          <h3 class="section-title" data-aos="fade-up">ចំណងដៃសិរីសួស្តី</h3>
-          <p class="section-subtitle" data-aos="fade-up" data-aos-delay="100">
-            លោកអ្នកអាចចូលរួមចងដៃតាមរយៈ KHQR ខាងក្រោម
-          </p>
-        </div>
-        <div class="row">
-          <div
-            class="col-lg-6 col-md-6 col-12 mb-4"
-            data-aos="fade-up"
-            data-aos-delay="200"
-          >
-            <div
-              class="card h-100 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="photos/KHQRS.png"
-                class="card-img-top khqr"
-                alt="Blog Post 1"
-              />
-            </div>
-          </div>
-          <div
-            class="col-lg-6 col-md-6 col-12 mb-4"
-            data-aos="fade-up"
-            data-aos-delay="200"
-          >
-            <div
-              class="card h-100 d-flex justify-content-center align-items-center"
-            >
-              <img
-                src="photos/KHQRR.png"
-                class="card-img-top khqr"
-                alt="Blog Post 1"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================================ -->
-    <!--                   FOOTER                     -->
-    <!-- ============================================ -->
-    <footer class="footer-main">
-      <div class="container">
-        <div class="row gy-5">
-          <!-- About Section -->
-          <div class="col-lg-4 col-md-12">
-            <a href="#" class="footer-brand">ណាក់ & សុណាត</a>
-            <p class="mt-2">
-              សូមចូលរួមអបអរសាទរជាមួយពួកយើង
-              ក្នុងឱកាសនៃការចាប់ផ្ដើមដំណើរជីវិតថ្មីជាមួយគ្នា។
-              ពួកយើងពិតជាមានកិត្តិយស និងសេចក្ដីត្រេកអរជាទីបំផុត ចំពោះក្ដីស្រឡាញ់
-              និងការគាំទ្រពីសំណាក់ក្រុមគ្រួសារ ព្រមទាំងមិត្តភក្តិទាំងអស់។
-              សូមអរគុណដែលបានចូលរួមជាផ្នែកមួយនៃរឿងរ៉ាវស្នេហ៍ដ៏មានន័យរបស់ពួកយើង។
-            </p>
-            <div class="social-icons-footer mt-4">
-              <a href="https://www.facebook.com/Preahreamz/" target="_blank"
-                ><i class="fa-brands fa-facebook-f"></i
-              ></a>
-              <a href="https://www.instagram.com/_pnak___/" target="_blank"
-                ><i class="fab fa-instagram"></i
-              ></a>
-              <a href="https://t.me/peenakz/" target="_blank"
-                ><i class="fab fa-telegram"></i
-              ></a>
-              <a href="https://www.tiktok.com/@pnak___/" target="_blank"
-                ><i class="fab fa-tiktok"></i
-              ></a>
-            </div>
-          </div>
-
-          <!-- Quick Links Section -->
-          <div class="col-lg-2 col-md-4 col-6">
-            <h5>តំណភ្ជាប់រហ័ស</h5>
-            <ul class="list-unstyled footer-links">
-              <li><a href="#story">ប្រវត្តិស្នេហា</a></li>
-              <li><a href="#events">ព្រឹត្តិការណ៍អាពាហ៍ពិពាហ៍</a></li>
-              <li><a href="#gallery">កម្រងរូបភាព</a></li>
-              <li><a href="#blog">ចងដៃ</a></li>
-            </ul>
-          </div>
-
-          <!-- The Wedding Section -->
-          <div class="col-lg-3 col-md-4 col-6">
-            <h5>អាពាហ៍ពិពាហ៍</h5>
-            <ul class="list-unstyled footer-links">
-              <li><a href="#location">ទីកន្លែង</a></li>
-              <li><a href="#events">កាលវិភាគ</a></li>
-              <li><a href="#gallery">កម្រងរូបភាព</a></li>
-              <li><a href="#rsvp">បញ្ជាក់ពីការចូលរួម</a></li>
-            </ul>
-          </div>
-
-          <!-- Contact Info Section -->
-          <div class="col-lg-3 col-md-4">
-            <h5>ទាក់ទងមកយើងខ្ញុំ</h5>
-            <ul class="list-unstyled contact-info">
-              <li class="d-flex mb-3">
-                <i class="fas fa-map-marker-alt mt-1"></i>
-                <span
-                  >ផ្ទះលេខ៥៤, ផ្លូវលេខ១៥៤ ភូមិអន្លក់កោង ឃុំឈើទាល ស្រុកបាណន់
-                  ខេត្តបាត់ដំបង</span
-                >
-              </li>
-              <li class="d-flex mb-3">
-                <i class="fas fa-envelope mt-1"></i>
-                <a
-                  href="mailto:hello@jamesandjane.com"
-                  class="text-white text-decoration-none"
-                  >pheanak69@gmail.com</a
-                >
-              </li>
-              <li class="d-flex">
-                <i class="fas fa-phone mt-1"></i>
-                <a
-                  href="tel:+1234567890"
-                  class="text-white text-decoration-none"
-                  >+855 93 949 149</a
-                >
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <!-- Footer Bottom -->
-      <div class="footer-bottom">
-        <div class="container text-center">
-          <p class="mb-0">
-            Copyright © 2026
-            <a href="https://t.me/peenakz" target="_blank">PHEA NAK</a>. All
-            Rights Reserved.
-          </p>
-        </div>
-      </div>
-    </footer>
-
-    <!-- Modal -->
-    <div
-      class="modal fade md_km"
-      id="rsvpModal"
-      tabindex="-1"
-      aria-labelledby="rsvpModalTitle"
-      aria-hidden="true"
-    >
-      <form id="rsvpForm" method="POST">
-        <div
-          class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down"
-        >
-          <div class="modal-content rounded-4 shadow px-3">
-            <!-- Header -->
-            <div class="modal-header border-0 pb-0">
-              <h4 class="modal-title fw-semibold" id="rsvpModalTitle">
-                💍 ទម្រង់បែបបទឆ្លើយតប
-              </h4>
-              <button
-                type="button"
-                class="btn-close"
-                data-bs-dismiss="modal"
-                aria-label="Close"
-              ></button>
-            </div>
-
-            <!-- Body -->
-            <div class="modal-body pt-2">
-              <p class="text-muted mb-4">
-                ការបញ្ជាក់ការចូលរួម ពួកយើងមានកិត្តិយសណាស់
-                ដែលមានវត្តមានលោកអ្នកក្នុងថ្ងៃដ៏ពិសេសបំផុតរបស់ពួកយើង
-              </p>
-
-              <!-- Name -->
-              <div class="mb-3">
-                <label class="form-label">ឈ្មោះពេញ</label>
-                <input
-                  type="text"
-                  name="fullName"
-                  class="form-control form-control-lg"
-                  placeholder="បញ្ចូលឈ្មោះរបស់អ្នក"
-                />
-              </div>
-
-              <!-- Email -->
-              <div class="mb-3">
-                <label class="form-label">អាសយដ្ឋានអ៊ីមែល</label>
-                <input
-                  type="email"
-                  name="email"
-                  class="form-control form-control-lg"
-                  placeholder="example@email.com"
-                />
-              </div>
-
-              <!-- Phone -->
-              <div class="mb-4">
-                <label class="form-label">លេខទូរស័ព្ទ</label>
-                <input
-                  type="text"
-                  name="phone"
-                  id="phoneDisplay"
-                  class="form-control form-control-lg"
-                  value="+855 "
-                  placeholder="+855 xxx xxx xxx"
-                />
-              </div>
-
-              <!-- Attendance -->
-              <div class="mb-4">
-                <label class="form-label fw-semibold mb-2">
-                  តើលោកអ្នកនឹងអញ្ជើញចូលរួមដែរឬទេ?
-                </label>
-
-                <div class="d-flex gap-3 flex-wrap">
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="attendance"
-                      id="attendYes"
-                      value="yes"
-                      checked
-                    />
-                    <label class="form-check-label" for="attendYes">
-                      ❤️ បាទ/ចាស អញ្ជើញចូលរួម
-                    </label>
-                  </div>
-
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="attendance"
-                      id="attendNo"
-                      value="no"
-                    />
-                    <label class="form-check-label" for="attendNo">
-                      😔 អធ្យាស្រ័យ មិនបានចូលរួម
-                    </label>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Guests -->
-              <div class="mb-3">
-                <label class="form-label fw-semibold mb-2">
-                  ចំនួនភ្ញៀវកិត្តិយស
-                </label>
-
-                <div class="d-flex gap-3 flex-wrap">
-                  <div class="form-check">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="guests"
-                      id="guest0"
-                      value="0"
-                      checked
-                    />
-                    <label class="form-check-label" for="guest0"
-                      >មកម្នាក់ឯង</label
-                    >
-                  </div>
-
-                  <div class="form-check me-2">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="guests"
-                      id="guest1"
-                      value="1"
-                    />
-                    <label class="form-check-label" for="guest1"
-                      >ចំនួន១នាក់</label
-                    >
-                  </div>
-
-                  <div class="form-check me-2">
-                    <input
-                      class="form-check-input"
-                      type="radio"
-                      name="guests"
-                      id="guest2"
-                      value="2"
-                    />
-                    <label class="form-check-label" for="guest2"
-                      >ចំនួន២នាក់</label
-                    >
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Footer -->
-            <div class="modal-footer border-0 pt-0">
-              <button
-                type="button"
-                class="btn btn-secondary px-4"
-                data-bs-dismiss="modal"
-              >
-                បោះបង់
-              </button>
-              <button type="submit" class="btn btn-primary px-4">បញ្ជូន</button>
-            </div>
-          </div>
-        </div>
-      </form>
     </div>
 
-    <!-- ============================================ -->
-    <!--              JAVASCRIPT FILES                -->
-    <!-- ============================================ -->
-    <!-- jQuery -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <!-- Bootstrap 5 JS Bundle -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <!-- AOS JS -->
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <!-- Lightbox2 JS -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container text-center">
+        <p class="mb-0">
+          Copyright © 2026
+          <a href="https://t.me/peenakz" target="_blank">PHEA NAK</a>. All
+          Rights Reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
 
-    <!-- Custom JS -->
-    <script src="script.js"></script>
-  </body>
+  <!-- Modal -->
+  <div class="modal fade md_km" id="rsvpModal" tabindex="-1" aria-labelledby="rsvpModalTitle" aria-hidden="true">
+    <form id="rsvpForm" method="POST">
+      <div class="modal-dialog modal-dialog-centered modal-lg modal-fullscreen-sm-down">
+        <div class="modal-content rounded-4 shadow px-3">
+          <!-- Header -->
+          <div class="modal-header border-0 pb-0">
+            <h4 class="modal-title fw-semibold" id="rsvpModalTitle">
+              💍 ទម្រង់បែបបទឆ្លើយតប
+            </h4>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+
+          <!-- Body -->
+          <div class="modal-body pt-2">
+            <p class="text-muted mb-4">
+              ការបញ្ជាក់ការចូលរួម ពួកយើងមានកិត្តិយសណាស់
+              ដែលមានវត្តមានលោកអ្នកក្នុងថ្ងៃដ៏ពិសេសបំផុតរបស់ពួកយើង
+            </p>
+
+            <!-- Name -->
+            <div class="mb-3">
+              <label class="form-label">ឈ្មោះពេញ</label>
+              <input type="text" name="fullName" class="form-control form-control-lg"
+                placeholder="បញ្ចូលឈ្មោះរបស់អ្នក" />
+            </div>
+
+            <!-- Phone -->
+            <div class="mb-4">
+              <label class="form-label">លេខទូរស័ព្ទ</label>
+              <input type="text" name="phone" id="phoneDisplay" class="form-control form-control-lg" value="+855 "
+                placeholder="+855 xxx xxx xxx" />
+            </div>
+
+            <!-- Attendance -->
+            <div class="mb-4">
+              <label class="form-label fw-semibold mb-2">
+                តើលោកអ្នកនឹងអញ្ជើញចូលរួមដែរឬទេ?
+              </label>
+
+              <div class="d-flex gap-3 flex-wrap">
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="attendance" id="attendYes" value="yes" checked />
+                  <label class="form-check-label" for="attendYes">
+                    ❤️ បាទ/ចាស អញ្ជើញចូលរួម
+                  </label>
+                </div>
+
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="attendance" id="attendNo" value="no" />
+                  <label class="form-check-label" for="attendNo">
+                    😔 អធ្យាស្រ័យ មិនបានចូលរួម
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Guests -->
+            <div class="mb-3">
+              <label class="form-label fw-semibold mb-2">
+                ចំនួនភ្ញៀវកិត្តិយស
+              </label>
+
+              <div class="d-flex gap-3 flex-wrap">
+                <div class="form-check">
+                  <input class="form-check-input" type="radio" name="guests" id="guest0" value="0" checked />
+                  <label class="form-check-label" for="guest0">មកម្នាក់ឯង</label>
+                </div>
+
+                <div class="form-check me-2">
+                  <input class="form-check-input" type="radio" name="guests" id="guest1" value="1" />
+                  <label class="form-check-label" for="guest1">ចំនួន១នាក់</label>
+                </div>
+
+                <div class="form-check me-2">
+                  <input class="form-check-input" type="radio" name="guests" id="guest2" value="2" />
+                  <label class="form-check-label" for="guest2">ចំនួន២នាក់</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Message -->
+            <div>
+              <label for="wish" class="form-label">សារ​សូមជូន</label>
+              <textarea id="wish" name="wish" class="form-control" rows="3"
+                placeholder="Write your wish here..."></textarea>
+            </div>
+          </div>
+
+          <!-- Footer -->
+          <div class="modal-footer border-0 pt-0">
+            <button type="button" class="btn btn-secondary px-4" data-bs-dismiss="modal">
+              បោះបង់
+            </button>
+            <button type="submit" class="btn btn-primary px-4">បញ្ជូន</button>
+          </div>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <!-- ============================================ -->
+  <!--              JAVASCRIPT FILES                -->
+  <!-- ============================================ -->
+  <!-- jQuery -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <!-- Lightbox2 JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+
 </html>
