@@ -181,7 +181,7 @@ function getDeviceInfo() {
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(data),
+        body: JSON.stringify(payload),
       });     
   
       if (!response.ok) throw new Error("Failed to submit");

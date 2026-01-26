@@ -1,8 +1,6 @@
 [build]
-  publish = "."  # your HTML files are in the root
-  command = ""  # empty because it’s a static site
+  functions = "netlify/functions"
 
-[dev]
-  publish = "." # serve files from root
-  port = 8888
-  functions = "netlify/functions"  # where your serverless functions will go
+[functions]
+  node_bundler = "esbuild"
+  external_node_modules = ["pg"]
