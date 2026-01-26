@@ -58,6 +58,7 @@ h6 {
 #khmer h5,
 #khmer h6 {
   font-family: Normal;
+  line-height: Normal;
 }
 
 a {
@@ -558,7 +559,7 @@ a:hover {
 .countdown-container {
   display: flex;
   gap: 2.5rem;
-  margin: 2rem 0;
+  margin: 1rem 0;
 }
 
 .countdown-item {

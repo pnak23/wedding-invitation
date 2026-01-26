@@ -1,121 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Admin RSVP</title>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Admin RSVP</title>
 
-<!-- Bootstrap -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
 
-<!-- DataTables -->
-<link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+    <!-- DataTables -->
+    <link
+      href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css"
+      rel="stylesheet"
+    />
 
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
-<!-- DataTables JS -->
-<script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
-<script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <!-- DataTables JS -->
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
 
-<style>
-body {
-  background: #f8f9fa;
-}
-</style>
-</head>
-<body>
-
-<div class="container py-5">
-  <h2 class="mb-4">📋 RSVP Admin Panel</h2>
-
-  <table id="rsvpTable" class="table table-striped table-bordered align-middle">
-    <thead class="table-dark">
-      <tr>
-        <th>#</th>
-        <th>Full Name</th>
-        <th>Email</th>
-        <th>Phone</th>
-        <th>Attendance</th>
-        <th>Guests</th>
-        <th>Action</th>
-      </tr>
-    </thead>
-    <tbody></tbody>
-  </table>
-</div>
-
-<script>
-$(document).ready(function () {
-
-  // 🔹 Fake RSVP Data (Replace with API later)
-  let rsvpData = [
-    {
-      id: 1,
-      fullName: "Nak Pee",
-      email: "nak@email.com",
-      phone: "+855 12345678",
-      attendance: "yes",
-      guests: 1
-    },
-    {
-      id: 2,
-      fullName: "Sonat",
-      email: "sonat@email.com",
-      phone: "+855 98765432",
-      attendance: "no",
-      guests: 0
-    }
-  ];
-
-  // 🔹 Initialize DataTable
-  const table = $('#rsvpTable').DataTable({
-    data: rsvpData,
-    columns: [
-      { data: 'id' },
-      { data: 'fullName' },
-      { data: 'email' },
-      { data: 'phone' },
-      {
-        data: 'attendance',
-        render: function (data) {
-          return data === "yes"
-            ? '<span class="badge bg-success">Attending</span>'
-            : '<span class="badge bg-danger">Not Attending</span>';
-        }
-      },
-      { data: 'guests' },
-      {
-        data: null,
-        orderable: false,
-        render: function () {
-          return `
-            <button class="btn btn-sm btn-danger delete-btn">
-              🗑 Delete
-            </button>
-          `;
-        }
+    <style>
+      body {
+        background: #f8f9fa;
       }
-    ]
-  });
+    </style>
+  </head>
+  <body>
+    <div class="container py-5">
+      <h2 class="mb-4">📋 RSVP Admin Panel</h2>
 
-  // 🔹 Delete Action
-  $('#rsvpTable tbody').on('click', '.delete-btn', function () {
-    const row = table.row($(this).parents('tr'));
-    const rowData = row.data();
+      <table
+        id="rsvpTable"
+        class="table table-striped table-bordered align-middle"
+      >
+        <thead class="table-dark">
+          <tr>
+            <th>#</th>
+            <th>Full Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Attendance</th>
+            <th>Guests</th>
+            <th>Device</th>
+            <th>Location</th>
+            <th>Submitted At</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
 
-    if (confirm(`Delete RSVP from "${rowData.fullName}"?`)) {
-      row.remove().draw();
+    <script>
+      $(document).ready(function () {
+        // 🔹 Fake RSVP Data (Replace with API later)
+        let rsvpData = [
+          {
+            id: 1,
+            fullName: "Nak Pee",
+            email: "nak@email.com",
+            phone: "+855 12345678",
+            attendance: "yes",
+            guests: 1,
+            device: {
+              deviceType: "Mobile",
+              platform: "iPhone",
+              browser: "Safari",
+            },
+            location: {
+              country: "Cambodia",
+              city: "Phnom Penh",
+            },
+            submittedAt: "2026-01-23 10:15",
+          },
+          {
+            id: 2,
+            fullName: "Sonat",
+            email: "sonat@email.com",
+            phone: "+855 98765432",
+            attendance: "no",
+            guests: 0,
+            device: {
+              deviceType: "Desktop",
+              platform: "Windows",
+              browser: "Chrome",
+            },
+            location: {
+              country: "Cambodia",
+              city: "Siem Reap",
+            },
+            submittedAt: "2026-01-22 18:30",
+          },
+        ];
 
-      // 🔥 Backend example (later)
-      // fetch(`/api/rsvp/${rowData.id}`, { method: 'DELETE' })
-    }
-  });
+        // 🔹 Initialize DataTable
+        const table = $("#rsvpTable").DataTable({
+          data: rsvpData,
+          columns: [
+            { data: "id" },
+            { data: "fullName" },
+            { data: "email" },
+            { data: "phone" },
+            {
+              data: "attendance",
+              render: function (data) {
+                return data === "yes"
+                  ? '<span class="badge bg-success">Attending</span>'
+                  : '<span class="badge bg-danger">Not Attending</span>';
+              },
+            },
+            { data: "guests" },
+            {
+              data: "device",
+              render: function (data) {
+                if (!data) return "-";
+                return `${data.deviceType} • ${data.browser}`;
+              },
+            },
+            {
+              data: "location",
+              render: function (data) {
+                if (!data) return "-";
+                return `${data.city}, ${data.country}`;
+              },
+            },
+            { data: "submittedAt" },
+            {
+              data: null,
+              orderable: false,
+              render: function () {
+                return `
+                  <button class="btn btn-sm btn-danger delete-btn">
+                    🗑 Delete
+                  </button>
+                `;
+              },
+            },
+          ],
+        });
 
-});
-</script>
+        // 🔹 Delete Action
+        $("#rsvpTable tbody").on("click", ".delete-btn", function () {
+          const row = table.row($(this).parents("tr"));
+          const rowData = row.data();
 
-</body>
+          if (confirm(`Delete RSVP from "${rowData.fullName}"?`)) {
+            row.remove().draw();
+
+            // 🔥 Backend example (later)
+            // fetch(`/api/rsvp/${rowData.id}`, { method: 'DELETE' })
+          }
+        });
+      });
+    </script>
+  </body>
 </html>

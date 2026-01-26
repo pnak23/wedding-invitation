@@ -114,6 +114,44 @@ window.addEventListener('load', function () {
   }, 2500);
 });
 
+// -------- Device Info --------
+function getDeviceInfo() {
+    const ua = navigator.userAgent;
+  
+    return {
+      deviceType: /Android|iPhone|iPad|iPod/i.test(ua) ? "Mobile" : "Desktop",
+      platform: navigator.platform,
+      browser: (() => {
+        if (ua.includes("Edg")) return "Edge";
+        if (ua.includes("Chrome")) return "Chrome";
+        if (ua.includes("Safari") && !ua.includes("Chrome")) return "Safari";
+        if (ua.includes("Firefox")) return "Firefox";
+        return "Unknown";
+      })(),
+      screen: `${screen.width}x${screen.height}`
+    };
+  }
+  
+  // -------- Location Info (IP-based) --------
+  async function getLocationInfo() {
+    try {
+      const res = await fetch("https://ipapi.co/json/");
+      if (!res.ok) throw new Error("Location lookup failed");
+  
+      const data = await res.json();
+  
+      return {
+        country: data.country_name,
+        city: data.city,
+        ip: data.ip
+      };
+    } catch (err) {
+      console.warn("Location not available");
+      return null;
+    }
+  }
+  
+
 
 document.getElementById("rsvpForm").addEventListener("submit", function (e) {
     e.preventDefault();
@@ -126,6 +164,17 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
       phone: form.phone.value.trim(),
       attendance: form.attendance.value,
       guests: Number(form.guests.value),
+    };
+
+    const deviceInfo = getDeviceInfo();
+    const locationInfo = getLocationInfo();
+  
+    // ➕ Final payload
+    const payload = {
+      ...data,
+      device: deviceInfo,
+      location: locationInfo,
+      submittedAt: new Date().toISOString()
     };
   
     try {
