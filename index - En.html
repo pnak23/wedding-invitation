@@ -101,7 +101,6 @@
     <div class="container">
       <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
         <div class="hero-body">
-          <!-- <span class="pre-title">We're Getting Married</span> -->
           <div class="wrap-name">
             <div class="bg-name text-center justify-content-center">
               <img src="icon/wrap-name-2.png" alt="Our Story" class="img-fluid" />
@@ -145,11 +144,11 @@
       </div>
     </div>
 
-    <div class="mouse-scroll">
-      <div class="mouse">
-        <div class="mouse-wheel"></div>
+    <div class="butterfly-animation">
+      <div class="butterfly">
+        <div class="wing left"></div>
+        <div class="wing right"></div>
       </div>
-      <div class="scroll-text">SCROLL DOWN</div>
     </div>
   </section>
   <!-- ============================================ -->
@@ -569,7 +568,9 @@
           A collection of moments and memories captured before we say 'I do.'.
         </p>
       </div>
+
       <div class="row">
+
         <div class="col-md-4 col-sm-6 gallery-item" data-aos="zoom-in">
           <a href="photos/SAI_1460.jpg" data-lightbox="gallery" data-title="The Proposal">
             <img src="photos/SAI_1460.jpg" class="img-fluid" alt="Gallery Image" />
@@ -628,10 +629,6 @@
         </div>
       </div>
     </div>
-    <!-- <div class="text-center mt-4">
-          <a href="#" class="btn btn-primary">View Full Gallery</a>
-        </div> -->
-    </div>
   </section>
 
   <!-- ============================================ -->
@@ -666,7 +663,7 @@
           YOUR PRESENCE IS OUR PRESENT
         </p> -->
       <div class="row justify-content-center align-items-center g-4">
-        <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="300">
+        <div class="col-md-6 col-12" data-aos="fade-up" data-aos-delay="300">
           <div class="map-section">
             <p class="map-address">📍 Battambang, Cambodia</p>
             <div class="map-container">
@@ -682,7 +679,7 @@
             </div>
           </div>
         </div>
-        <div class="col-xl-6 col-12" data-aos="fade-up" data-aos-delay="400">
+        <div class="col-md-6 col-12" data-aos="fade-up" data-aos-delay="400">
           <div class="location-info">
             <div class="info-card">
               <i class="fas fa-map-marker-alt"></i>
@@ -859,6 +856,12 @@
               <input type="text" name="fullName" class="form-control form-control-lg" placeholder="Enter your name" />
             </div>
 
+            <!-- Email -->
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" name="email" class="form-control form-control-lg" placeholder="example@email.com" />
+            </div>
+
             <!-- Phone -->
             <div class="mb-4">
               <label class="form-label">Phone Number</label>
@@ -912,13 +915,6 @@
                 </div>
               </div>
             </div>
-
-            <div class="mb-3">
-              <label for="wish" class="form-label">Message for the Couple </label>
-              <textarea id="wish" name="wish" class="form-control" rows="3"
-                placeholder="Write your wish here..."></textarea>
-            </div>
-
           </div>
 
           <!-- Footer -->
