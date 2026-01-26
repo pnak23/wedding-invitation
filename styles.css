@@ -20,6 +20,11 @@
   src: url("font/Bokor-Regular.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "Siemreap";
+  src: url("font/Siemreap.ttf") format("truetype");
+}
+
 body {
   font-family: var(--body-font);
   color: var(--text-color);
@@ -1072,7 +1077,10 @@ a:hover {
   text-decoration: underline;
 }
 
-// Modal
+ /* Modal */
+ .md_km {
+  font-family: "Siemreap" !important;
+ }
 .location-section {
   padding: 80px 20px;
   text-align: center;
