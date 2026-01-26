@@ -153,9 +153,8 @@ function getDeviceInfo() {
   
 
 
-document.getElementById("rsvpForm").addEventListener("submit", function (e) {
+  document.getElementById("rsvpForm").addEventListener("submit", async function (e) {
     e.preventDefault();
-  
     const form = e.target;
   
     const data = {
@@ -165,11 +164,10 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
       attendance: form.attendance.value,
       guests: Number(form.guests.value),
     };
-
-    const deviceInfo = getDeviceInfo();
-    const locationInfo = getLocationInfo();
   
-    // ➕ Final payload
+    const deviceInfo = getDeviceInfo();
+    const locationInfo = await getLocationInfo(); // ⚠️ Added await
+  
     const payload = {
       ...data,
       device: deviceInfo,
@@ -178,32 +176,26 @@ document.getElementById("rsvpForm").addEventListener("submit", function (e) {
     };
   
     try {
-        // const response = await fetch("https://your-api.com/rsvp", {
-        //   method: "POST",
-        //   headers: {
-        //     "Content-Type": "application/json",
-        //   },
-        //   body: JSON.stringify(data),
-        // });
-    
-        if (!response.ok) {
-          throw new Error("Failed to submit");
-        }
-    
-        // const result = await response.json();
-        alert("🙏 សូមអរគុណ! ការឆ្លើយតបរបស់អ្នកត្រូវបានបញ្ជូនជោគជ័យ");
-        form.reset();
-    
-        // Close modal
-        const modal = bootstrap.Modal.getInstance(
-          document.getElementById("rsvpModal")
-        );
-        modal.hide();
-    
-      } catch (error) {
-        console.error(error);
-        alert("❌ មានបញ្ហា សូមព្យាយាមម្ដងទៀត");
-      }
+      const response = await fetch("/.netlify/functions/rsvp", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(data),
+      });     
+  
+      if (!response.ok) throw new Error("Failed to submit");
+  
+      alert("🙏 សូមអរគុណ! ការឆ្លើយតបរបស់អ្នកត្រូវបានបញ្ជូនជោគជ័យ");
+      form.reset();
+  
+      const modal = bootstrap.Modal.getInstance(document.getElementById("rsvpModal"));
+      modal.hide();
+    } catch (error) {
+      console.error(error);
+      alert("❌ មានបញ្ហា សូមព្យាយាមម្ដងទៀត");
+    }
   });
+  
   
   
